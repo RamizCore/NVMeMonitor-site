@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/support/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/support/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/hi/support/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor में कनेक्ट की गई बाहरी SSD, उसका समग्र तापमान, सेंसर की रीडिंग और SMART डेटा दिख रहे हैं">
+  <meta property="og:image:alt" content="NVMe Monitor का पॉपओवर: गर्म हो रही ड्राइव, पिछले एक घंटे के चार्ट के साथ उसका तापमान, छोटा सारांश, और तापमान का विवरण, स्थिति का विवरण तथा त्रुटि लॉग और सेल्फ़-टेस्ट की पंक्तियाँ">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
-  <header class="bar masthead">
-    <a class="brand" href="/hi/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>मेनू</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="मुख्य नेविगेशन"><a href="/hi/" class="desktop-link">परिचय</a><a href="/hi/support/" aria-current="page">सहायता</a><a href="/hi/privacy/" class="desktop-link">गोपनीयता</a><a href="/hi/press/" class="desktop-link">प्रेस किट</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/hi/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>मेनू</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="मुख्य नेविगेशन"><a href="/hi/">परिचय</a><a href="/hi/support/" aria-current="page">सहायता</a><a href="/hi/privacy/">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">भाषा</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,26 +64,36 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">सिस्टम के अनुसार</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">हल्की</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">गहरी</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <article>
-      <h1>NVMe Monitor सहायता</h1>
-      <p>हमें बताएँ कि आप क्या करना चाह रहे थे और क्या हुआ। अगर समस्या से जुड़ी हों, तो अपने Mac, SSD और एनक्लोज़र के मॉडल और macOS का संस्करण भी लिखें।</p>
-      <p><a class="button" href="mailto:support@nvmemonitor.app">सहायता के लिए ईमेल करें · <bdi>support@nvmemonitor.app</bdi></a></p>
-      <h2 id="compatibility">कौन-सी ड्राइव काम करती हैं?</h2><p>NVMe Monitor के लिए macOS 27 या उसके बाद का संस्करण और ऐसी बाहरी SSD चाहिए जिसे macOS सीधे NVMe के तौर पर पहचान सके। संगत Thunderbolt और USB4 एनक्लोज़र से PCIe के ज़रिए कंट्रोलर का ऐक्सेस मिल सकता है। कुछ एनक्लोज़र SMART डेटा आगे नहीं भेजते, भले ही Finder में फ़ाइलें खुलती हों।</p>
-      <h2 id="missing-drive">मेरी ड्राइव या उसका SMART डेटा नहीं दिख रहा</h2>
-      <ol><li>डिस्क यूटिलिटी में देखें कि SSD एक फ़िज़िकल ड्राइव के तौर पर दिख रही है या नहीं।</li><li>अगर एनक्लोज़र Thunderbolt या USB4 के साथ काम करता है, तो उसे सही केबल से सीधे जोड़ें।</li><li>NVMe Monitor में “रीफ़्रेश करें” चुनें। अगर आपने कोई ड्राइव ख़ुद चुनी थी और उसे फिर से जोड़ा है, तो “सेटिंग्ज़” → “निगरानी” में उसे दोबारा चुनें।</li></ol>
-      <h2>सूचनाएँ और तापमान की इकाइयाँ</h2><p>“सेटिंग्ज़” → “अलर्ट” में सूचनाएँ चालू करें और macOS में उनकी अनुमति दें। “सेटिंग्ज़” → “निगरानी” में सेल्सियस, फ़ारेनहाइट या सिस्टम के अनुसार इकाई चुनें।</p>
-      <h2>वैकल्पिक जाँच रिपोर्ट</h2><p>“सेटिंग्ज़” → “सहायता और गोपनीयता” में आप अपने Mac पर मौजूद MetricKit रिपोर्ट देख या हटा सकते हैं। रिपोर्ट शेयर करने के लिए “MetricKit जाँच फ़ाइल अटैच करें” चुनें। ईमेल के ड्राफ़्ट में सहायता का पता भरें और भेजने से पहले संदेश और अटैचमेंट देख लें।</p>
-      <p><a href="/hi/privacy/">गोपनीयता नीति पढ़ें</a></p>
+      <header class="page-header">
+        <h1>NVMe Monitor सहायता</h1>
+        <p class="lede">हमें बताएँ कि आप क्या करना चाह रहे थे और क्या हुआ। अगर समस्या से जुड़ी हों, तो अपने Mac, SSD और एनक्लोज़र के मॉडल और macOS का संस्करण भी लिखें।</p>
+        <p><a class="button" href="mailto:support@nvmemonitor.app">सहायता के लिए ईमेल करें · <bdi>support@nvmemonitor.app</bdi></a></p>
+      </header>
+      <section class="topic"><h2 id="compatibility">कौन-सी ड्राइव काम करती हैं?</h2><p>NVMe Monitor के लिए macOS 27 या उसके बाद का संस्करण और ऐसी बाहरी SSD चाहिए जिसे macOS सीधे NVMe के तौर पर पहचान सके। संगत Thunderbolt और USB4 एनक्लोज़र से PCIe के ज़रिए कंट्रोलर का ऐक्सेस मिल सकता है। कुछ एनक्लोज़र SMART डेटा आगे नहीं भेजते, भले ही Finder में फ़ाइलें खुलती हों।</p></section>
+      <section class="topic"><h2 id="missing-drive">मेरी ड्राइव या उसका SMART डेटा नहीं दिख रहा</h2>
+        <ol class="steps"><li>डिस्क यूटिलिटी में देखें कि SSD एक फ़िज़िकल ड्राइव के तौर पर दिख रही है या नहीं।</li><li>अगर एनक्लोज़र Thunderbolt या USB4 के साथ काम करता है, तो उसे सही केबल से सीधे जोड़ें।</li><li>NVMe Monitor में “रीफ़्रेश करें” चुनें। अगर आपने कोई ड्राइव ख़ुद चुनी थी और उसे फिर से जोड़ा है, तो “सेटिंग्ज़” → “निगरानी” में उसे दोबारा चुनें।</li></ol></section>
+      <section class="topic"><h2>सूचनाएँ, फ़ोकस और तापमान की इकाइयाँ</h2><p>“सेटिंग्ज़” → “अलर्ट” में सूचनाएँ चालू करें और macOS में उनकी अनुमति दें। “सेटिंग्ज़” → “निगरानी” में सेल्सियस, फ़ारेनहाइट या सिस्टम के अनुसार इकाई चुनें।</p><p>गंभीर हेल्थ चेतावनियाँ समय-संवेदी के रूप में भेजी जा सकती हैं। फ़ोकस के दौरान तापमान की चेतावनियाँ म्यूट करने के लिए सिस्टम सेटिंग्ज़ में उस फ़ोकस में NVMe Monitor का फ़िल्टर जोड़ें।</p></section>
+      <section class="topic"><h2>विजेट या कंट्रोल पुरानी रीडिंग दिखाता है</h2><p>विजेट और कंट्रोल सेंटर के कंट्रोल वही आख़िरी रीडिंग दिखाते हैं जो ऐप ने ली थी। NVMe Monitor को मेनू बार में चलता रहने दें, फिर उन्हें अपडेट करने के लिए “रीफ़्रेश करें” चुनें।</p></section>
+      <section class="topic"><h2>सारांश साधारण दिखता है</h2><p>सारांश Apple Intelligence से तब लिखा जाता है जब वह आपके Mac पर और आपकी भाषा में उपलब्ध हो, और चालू हो। नहीं तो NVMe Monitor साधारण सारांश दिखाता है। बाक़ी सब कुछ वैसे ही काम करता है।</p></section>
+      <section class="topic"><h2>त्रुटि लॉग और सेल्फ़-टेस्ट</h2><p>NVMe Monitor सिर्फ़ वही पढ़ता है जो ड्राइव ने दर्ज किया है। वह सेल्फ़-टेस्ट शुरू नहीं कर सकता, लॉग साफ़ नहीं कर सकता और ड्राइव में कोई बदलाव नहीं कर सकता।</p></section>
+      <section class="topic"><h2>वैकल्पिक जाँच रिपोर्ट</h2><p>“सेटिंग्ज़” → “सहायता और गोपनीयता” में आप अपने Mac पर मौजूद MetricKit रिपोर्ट देख या हटा सकते हैं। रिपोर्ट शेयर करने के लिए “MetricKit जाँच फ़ाइल अटैच करें” चुनें। ईमेल के ड्राफ़्ट में सहायता का पता भरें और भेजने से पहले संदेश और अटैचमेंट देख लें।</p></section>
+      <p><a class="text-link" href="/hi/privacy/">गोपनीयता नीति पढ़ें</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/hi/">NVMe Monitor</a><p>आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p></div>
-    <div><p>शॉर्टकट्स में “ड्राइव का तापमान पाएँ” क्रिया</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="पेज का निचला हिस्सा"><a href="/hi/">परिचय</a><a href="/hi/support/" aria-current="page">सहायता</a><a href="/hi/privacy/">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/hi/">NVMe Monitor</a><p>आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p></div>
+        <nav aria-label="पेज का निचला हिस्सा"><a href="/hi/">परिचय</a><a href="/hi/support/" aria-current="page">सहायता</a><a href="/hi/privacy/">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>शॉर्टकट्स में “ड्राइव का तापमान पाएँ” क्रिया</p></div>
+    </div>
   </footer>
 </body>
 </html>

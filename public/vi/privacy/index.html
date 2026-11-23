@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/vi/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor hiển thị SSD ngoài đang kết nối cùng nhiệt độ tổng hợp, nhiệt độ từng cảm biến và các chỉ số SMART">
+  <meta property="og:image:alt" content="Bảng bật lên của NVMe Monitor: một ổ đĩa đang ấm lên, nhiệt độ của ổ cùng biểu đồ một giờ qua, bản tóm tắt ngắn và các hàng Chi tiết nhiệt độ, Chi tiết tình trạng, Nhật ký lỗi và tự kiểm tra">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Chuyển đến nội dung</a>
-  <header class="bar masthead">
-    <a class="brand" href="/vi/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Điều hướng chính"><a href="/vi/" class="desktop-link">Tổng quan</a><a href="/vi/support/">Hỗ trợ</a><a href="/vi/privacy/" aria-current="page" class="desktop-link">Quyền riêng tư</a><a href="/vi/press/" class="desktop-link">Bộ tài liệu báo chí</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/vi/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Điều hướng chính"><a href="/vi/">Tổng quan</a><a href="/vi/support/">Hỗ trợ</a><a href="/vi/privacy/" aria-current="page">Quyền riêng tư</a><a href="/vi/press/">Bộ tài liệu báo chí</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Ngôn ngữ</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Theo hệ thống</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Sáng</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Tối</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>Chính sách quyền riêng tư</h1>
       <p>Nhà phát hành: Ramiz Kichibekov</p><p>Tóm lại: NVMe Monitor không có quyền truy cập mạng. Ứng dụng không dùng phân tích, quảng cáo hay tài khoản. Ứng dụng không lưu lịch sử chỉ số trên ổ đĩa. Số sê-ri không bao giờ được lưu hoặc hiển thị.</p>
       <h2>Thông tin ổ đĩa</h2><p>Ứng dụng đọc thông tin thiết bị như mẫu ổ đĩa, kiểu kết nối, dung lượng và mã định danh ổ đĩa hiện tại của macOS, cùng nhiệt độ, cảnh báo và bộ đếm mức sử dụng SMART, nhật ký lỗi và kết quả tự kiểm tra. Ứng dụng không mở tệp trên ổ. Khi ứng dụng đọc ngưỡng nhiệt độ của ổ đĩa, macOS trả về các ngưỡng này cùng với số sê-ri của ổ. Ứng dụng xóa số sê-ri ngay lập tức và không bao giờ lưu hoặc hiển thị số này. Nhiệt độ trong một giờ gần nhất cho biểu đồ chỉ được giữ trong bộ nhớ và biến mất khi bạn thoát ứng dụng.</p>
@@ -84,11 +86,15 @@
       <p>Hãy liên hệ nếu bạn có câu hỏi về quyền riêng tư hoặc muốn yêu cầu xóa thông tin đã chia sẻ qua email. <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/vi/">NVMe Monitor</a><p>Chạy ngay trên máy Mac. Không cần tài khoản.</p></div>
-    <div><p>Lấy nhiệt độ ổ đĩa trong Phím tắt</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Chân trang"><a href="/vi/">Tổng quan</a><a href="/vi/support/">Hỗ trợ</a><a href="/vi/privacy/" aria-current="page">Quyền riêng tư</a><a href="/vi/press/">Bộ tài liệu báo chí</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/vi/">NVMe Monitor</a><p>Chạy ngay trên máy Mac. Không cần tài khoản.</p></div>
+        <nav aria-label="Chân trang"><a href="/vi/">Tổng quan</a><a href="/vi/support/">Hỗ trợ</a><a href="/vi/privacy/" aria-current="page">Quyền riêng tư</a><a href="/vi/press/">Bộ tài liệu báo chí</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Lấy nhiệt độ ổ đĩa trong Phím tắt</p></div>
+    </div>
   </footer>
 </body>
 </html>

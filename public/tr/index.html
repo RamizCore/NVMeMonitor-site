@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/tr/">
@@ -36,18 +36,19 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor bağlı harici SSD’yi, bileşik sıcaklığı, sensör sıcaklıklarını ve SMART ölçümlerini gösteriyor">
+  <meta property="og:image:alt" content="NVMe Monitor açılır paneli: ısınan bir sürücü, son bir saatin grafiğiyle birlikte sıcaklığı, kısa bir özet ve sıcaklık ayrıntıları, sağlık ayrıntıları ile hata günlüğü ve kendi kendine testler satırları">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NVMe Monitor","url":"https://nvmemonitor.app/tr/","inLanguage":"tr","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 27+","description":"Mac’in menü çubuğundan harici NVMe SSD’lerin sıcaklığını ve SMART durumunu görün. Uyumlu sürücüleri izleyin, yerel uyarılar ayarlayın ve Kestirmeler’de sıcaklık bilgisi alın.","image":"https://nvmemonitor.app/assets/social.jpg"}</script>
 </head>
 <body class="page-home">
   <a class="skip" href="#main">İçeriğe geç</a>
-  <header class="bar masthead">
-    <a class="brand" href="/tr/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menü</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Ana gezinme"><a class="desktop-link" href="#compatibility">Uyumluluk</a><a href="/tr/support/">Destek</a><a href="/tr/privacy/" class="desktop-link">Gizlilik</a><a href="/tr/press/" class="desktop-link">Basın Kiti</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/tr/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menü</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Ana gezinme"><a href="#compatibility">Uyumluluk</a><a href="/tr/support/">Destek</a><a href="/tr/privacy/">Gizlilik</a><a href="/tr/press/">Basın Kiti</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Dil</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -64,55 +65,97 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Sisteme göre</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Açık</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Koyu</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1><span>SSD’nizin ne kadar</span> <span>ısındığını görün.</span></h1>
-        <p class="intro">Harici NVMe sürücülerinizin sıcaklığına ve SMART durumuna doğrudan Mac’in menü çubuğundan bakın.</p>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>SSD’nizin ne zaman ısındığını bilin.</h1>
+        <p class="intro">Harici NVMe sürücülerinizin sıcaklığı, ısı kaynaklı yavaşlamaları ve SMART durumu doğrudan Mac’in menü çubuğunda.</p>
         <div class="hero-actions">
           <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
           <a class="button" href="#compatibility">Uyumluluğu kontrol et</a>
         </div>
-        <p class="hero-requirement">macOS 27 veya daha yeni bir sürüm.</p>
+        <p class="hero-requirement">macOS 27 veya daha yeni bir sürüm. Mac’inizde yerel olarak çalışır. Hesap gerekmez.</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">Uygulama önizlemesi</span>
-          <div class="control control-temperature-unit" hidden>
-        <span class="control-caption" id="temperature-unit-label">Sıcaklık birimi</span>
-        <details class="dropdown" id="temperature-unit">
-          <summary class="dropdown-trigger" aria-labelledby="temperature-unit-label temperature-unit-value">
-            <span id="temperature-unit-value" class="dropdown-value">Santigrat (°C)</span><span class="glyph glyph-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="celsius" aria-pressed="true">Santigrat (°C)</button></li><li><button type="button" dir="auto" data-value="fahrenheit" aria-pressed="false">Fahrenhayt (°F)</button></li></ul>
-        </details>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art"><picture id="hero-preview" data-base="/assets/app/tr/hero"><source srcset="/assets/app/tr/hero-dark-c.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/hero-light-c.webp" width="420" height="665" fetchpriority="high" decoding="async" alt="NVMe Monitor açılır paneli: ısınan bir sürücü, son bir saatin grafiğiyle birlikte sıcaklığı, kısa bir özet ve sıcaklık ayrıntıları, sağlık ayrıntıları ile hata günlüğü ve kendi kendine testler satırları"></picture></div></div>
+        <figcaption class="stage-caption">
+          <span>Örnek SMART ölçümü / 2 TB harici NVMe</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="Sıcaklık birimi" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="Santigrat">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="Fahrenhayt">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="temperature">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Sıcaklık</p><h2 id="temperature">Isının sürücünüzü yavaşlatıp yavaşlatmadığını görün.</h2><p class="lead">Tek bir sayı değil. Sürücünün bildirdiği her sensör ve ısının yol açtıkları.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Bileşik sıcaklık ve bildirilen her sensör</h3><p>Bileşik sıcaklık ve sürücünün bildirdiği her sensör; en sıcak olanı ayrıca belirtilir.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Yavaşlamalar, sayılarıyla</h3><p>Sürücünün soğumak için kaç kez ve ne kadar süre yavaşladığı.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Uyarınız, sürücünün kendi sınırlarının yanında</h3><p>Uyarınızı sürücünün kendi bildirdiği uyarı ve kritik sıcaklıklarla karşılaştırın ve bunların üzerinde geçen süreyi görün.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Son bir saat grafik olarak</h3><p>Yalnızca bellekte tutulur. Diske hiçbir şey yazılmaz.</p></div></li></ul>
       </div>
+      <div class="stage stage-temperature"><picture><source srcset="/assets/app/tr/temperature-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/temperature-light.webp" width="384" height="676" loading="lazy" decoding="async" alt="Açılır panelde sıcaklık ayrıntıları: uyarınız ve sürücünün sınırları, her sensör, yavaşlama sayıları ve sürücünün sınırlarının üzerinde geçen süre"></picture></div>
+    </section>
+    <section class="feature-row" aria-labelledby="health">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">SMART durumu</p><h2 id="health">Sürücü sağlığı, sade bir dille.</h2><p class="lead">Sürücünün kendisi hakkında bildirdikleri, onaltılık bayraklar olmadan.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Kritik uyarılar, açıklamalarıyla</h3><p>Azalan yedek alan, salt okunur mod, düşen güvenilirlik: her uyarı açıkça anlatılır.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Yedek, yıpranma ve sayaçlar</h3><p>Kullanılabilir yedek kapasite, tüketilen kullanım ömrü, açık kalma süresi, güvenli olmayan kapanmalar, okunan ve yazılan veri.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Hata günlüğü ve kendi kendine test sonuçları</h3><p>Uygulama, sürücünün kaydettiklerini gösterir. Hiçbir zaman kendi kendine test, biçimlendirme veya temizleme (sanitize) işlemi başlatmaz.</p></div></li></ul>
+      </div>
+      <div class="stage stage-health"><picture><source srcset="/assets/app/tr/health-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/health-light.webp" width="384" height="685" loading="lazy" decoding="async" alt="Açılır panelde sağlık ayrıntıları: sürücünün bildirdikleri, kullanılabilir yedek kapasite, tüketilen kullanım ömrü ve kullanım sayaçları"></picture></div>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="alerts">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Uyarılar</p><h2 id="alerts">Dikkatinize saygı duyan uyarılar.</h2><p class="lead">Bir uyarı sıcaklığı belirleyin veya sürücünün önerdiğini kullanın.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Bildirimde eylemler</h3><p>Doğrudan uyarıdan NVMe Monitor’ı açın veya o sürücüyü bir saatliğine sessize alın.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Sürücüye göre gruplanır</h3><p>Her sürücünün Bildirim Merkezi’nde kendi grubu olur.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Odak filtresi</h3><p>Odak sırasında sıcaklık uyarılarını sessize alın, kritik sağlık uyarılarını koruyun.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Kritik sağlık uyarıları için Zamana Duyarlı</h3><p>Kritik sağlık uyarıları Odak sırasında görünebilir. Sıcaklık uyarıları asla görünmez.</p></div></li></ul>
+      </div>
+      <div class="stage stage-alerts"><picture><source srcset="/assets/app/tr/alerts-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/alerts-light.webp" width="657.5" height="335.5" loading="lazy" decoding="async" alt="NVMe Monitor’da bildirim ayarları: eylemler, gruplama, Zamana Duyarlı iletim ve Odak filtresi"></picture></div>
+    </section>
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          <header class="section-header"><p class="eyebrow">Aygıtta özet</p><h2 id="summary">Mac’inizde yazılan kısa bir özet.</h2><p class="lead">NVMe Monitor, Apple Intelligence ile bir sürücünün durumunu birkaç cümleyle özetler. Özet Mac’inizde yazılır. Hiçbir şey hiçbir yere gönderilmez.</p></header>
+          <p class="note">Apple Intelligence kapalıysa veya kullanılamıyorsa bunun yerine temel bir özet gösterilir.</p>
         </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="NVMe Monitor bağlı harici SSD’yi, bileşik sıcaklığı, sensör sıcaklıklarını ve SMART ölçümlerini gösteriyor"></div>
-          <figcaption>Örnek SMART ölçümü / 2 TB harici NVMe</figcaption>
-        </figure>
+        <figure class="summary-card"><picture><source srcset="/assets/app/tr/summary-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/summary-light.webp" width="384" height="98" loading="lazy" decoding="async" alt="Açılır paneldeki Özet kartı; sürücünün durumu hakkında birkaç cümle içeriyor"></picture><figcaption>Burada gösterilen: temel özet.</figcaption></figure>
       </div>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">Bağlı tüm sürücüler tek bir menüde.</h2>
-      <div class="columns"><div><span class="glyph glyph-temperature" aria-hidden="true"></span><h3>Sıcaklık</h3><p>Bileşik sıcaklığı ve varsa sürücünün bildirdiği ek sensör ölçümlerini görün.</p></div><div><span class="glyph glyph-smart" aria-hidden="true"></span><h3>SMART durumu</h3><p>Aşınma, yedek kapasite, çalışma süresi ve ortam hatalarını tek bir yerde inceleyin.</p></div><div><span class="glyph glyph-alerts" aria-hidden="true"></span><h3>Yerel uyarılar</h3><p>Bir sıcaklık eşiği belirleyin ve sürücü bir uyarı bildirdiğinde bildirim alın.</p></div></div>
+    <section class="across" aria-labelledby="across">
+      <header class="section-header"><p class="eyebrow">macOS’in her yerinde</p><h2 id="across">İhtiyaç duyduğunuzda orada.</h2><p class="lead">Bir araç takımına göz atın, Siri’ye sorun veya sürücüyü menü çubuğundan çıkarın.</p></header>
+      <div class="stage stage-widgets" role="img" aria-label="Küçük ve orta boyutlarda Sürücü Sıcaklığı araç takımı"><picture><source srcset="/assets/app/tr/widget-small-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/widget-small-light.webp" width="170" height="170" loading="lazy" decoding="async" alt=""></picture><picture><source srcset="/assets/app/tr/widget-medium-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/tr/widget-medium-light.webp" width="364" height="170" loading="lazy" decoding="async" alt=""></picture></div>
+      <ul class="card-grid"><li><span class="icon-tile"><span class="glyph glyph-chart" aria-hidden="true"></span></span><h3>Araç takımları</h3><p>Küçük, orta ve büyük. Araç takımları, uygulamanın aldığı son ölçümü gösterir.</p></li><li><span class="icon-tile"><span class="glyph glyph-gauge" aria-hidden="true"></span></span><h3>Denetim Merkezi</h3><p>Sürücü Sıcaklığı ve Sürücüleri Yenile, Denetim Merkezi’nde denetim olarak yer alır.</p></li><li><span class="icon-tile"><span class="glyph glyph-shortcuts" aria-hidden="true"></span></span><h3>Kestirmeler, Siri ve Spotlight</h3><p>Bir sürücünün sıcaklığını veya sağlık durumunu alın, bağlı sürücüleri listeleyin ya da bir sürücünün aşırı ısınıp ısınmadığını kontrol edin.</p></li><li><span class="icon-tile"><span class="glyph glyph-eject" aria-hidden="true"></span></span><h3>Menü çubuğundan çıkarma</h3><p>Finder’ı açmadan sürücüyü çıkarın. Sürücü sıcaksa veya az önce kullanıldıysa uygulama önce size sorar.</p></li><li><span class="icon-tile"><span class="glyph glyph-info" aria-hidden="true"></span></span><h3>17 dil</h3><p>Sağdan sola yazılan Arapça dahil tümüyle yerelleştirildi.</p></li><li><span class="icon-tile"><span class="glyph glyph-bolt" aria-hidden="true"></span></span><h3>Düşük Güç Modu</h3><p>Düşük Güç Modu’nda sürücüler en fazla dakikada bir okunur.</p></li></ul>
+    </section>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        <header class="section-header"><p class="eyebrow">Gizlilik</p><h2 id="privacy">Ölçümleriniz Mac’inizde kalır.</h2><p class="lead">Ağ erişimi yok, hesap yok, hiçbir şey toplanmaz.</p></header>
+        <ul class="facts"><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Ağ yok</h3><p>Uygulama hiçbir ağ bağlantısı kurmaz.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Analiz yok</h3><p>İzleme yok, reklam yok, hesap yok.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Diskte geçmiş yok</h3><p>Son bir saatin grafiği bellekte kalır. Araç takımları yalnızca son ölçümü alır.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Seri numarası yok</h3><p>Seri numaraları hiçbir zaman saklanmaz veya gösterilmez.</p></li></ul>
+        <a class="text-link" href="/tr/privacy/">Gizlilik Politikasını okuyun</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">Sürücüm uyumlu mu?</h2></div>
-        <div class="requirements">
-          <dl><div><dt>Mac</dt><dd>macOS 27 veya daha yeni bir sürüm.</dd></div><div><dt>Sürücü</dt><dd>Harici NVMe SSD.</dd></div><div><dt>Kutu</dt><dd>Yerel NVMe erişimi sağlayan Thunderbolt veya USB4. SMART verilerinin kullanılabilirliği kutuya bağlıdır.</dd></div></dl>
-          <a href="/tr/support/#missing-drive">Sürücüm neden görünmüyor?</a>
-        </div>
+      <header class="section-header"><p class="eyebrow">Uyumluluk</p><h2 id="compatibility-title">Sürücüm uyumlu mu?</h2></header>
+      <div class="requirements">
+        <dl class="fact-rows"><div><dt>Mac</dt><dd>macOS 27 veya daha yeni bir sürüm.</dd></div><div><dt>Sürücü</dt><dd>Harici NVMe SSD.</dd></div><div><dt>Kutu</dt><dd>Yerel NVMe erişimi sağlayan Thunderbolt veya USB4. SMART verilerinin kullanılabilirliği kutuya bağlıdır.</dd></div></dl>
+        <a class="text-link" href="/tr/support/#missing-drive">Sürücüm neden görünmüyor?</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">Tüm harici sürücülerinize göz kulak olun.</h2>
+        <p class="lead">Tek bir menü çubuğu öğesi. Tüm harici NVMe sürücüleriniz.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+        <p class="note">macOS 27 veya daha yeni bir sürüm. Mac’inizde yerel olarak çalışır. Hesap gerekmez.</p>
       </div>
     </section>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/tr/">NVMe Monitor</a></div>
-    <nav aria-label="Alt bilgi"><a href="/tr/" aria-current="page">Genel Bakış</a><a href="/tr/support/">Destek</a><a href="/tr/privacy/">Gizlilik</a><a href="/tr/press/">Basın Kiti</a></nav>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/tr/">NVMe Monitor</a><p>Mac’inizde yerel olarak çalışır. Hesap gerekmez.</p></div>
+        <nav aria-label="Alt bilgi"><a href="/tr/" aria-current="page">Genel Bakış</a><a href="/tr/support/">Destek</a><a href="/tr/privacy/">Gizlilik</a><a href="/tr/press/">Basın Kiti</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Kestirmeler’de “Sürücü sıcaklığını al” eylemi</p></div>
+    </div>
   </footer>
 </body>
 </html>

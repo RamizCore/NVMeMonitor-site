@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/uk/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor показує під’єднаний зовнішній SSD, зведену температуру, показники датчиків і дані SMART">
+  <meta property="og:image:alt" content="Спливна панель NVMe Monitor: накопичувач, що нагрівається, його температура з графіком за останню годину, короткий підсумок і рядки «Докладніше про температуру», «Докладніше про стан» та «Журнал помилок і самодіагностика»">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Перейти до вмісту</a>
-  <header class="bar masthead">
-    <a class="brand" href="/uk/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Меню</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Основна навігація"><a href="/uk/" class="desktop-link">Огляд</a><a href="/uk/support/">Підтримка</a><a href="/uk/privacy/" aria-current="page" class="desktop-link">Приватність</a><a href="/uk/press/" class="desktop-link">Прескіт</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/uk/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Меню</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Основна навігація"><a href="/uk/">Огляд</a><a href="/uk/support/">Підтримка</a><a href="/uk/privacy/" aria-current="page">Приватність</a><a href="/uk/press/">Прескіт</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Мова</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Як у системі</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Світлий</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Темний</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>Політика конфіденційності</h1>
       <p>Видавець — Раміз Кічібеков</p><p>Коротко: у програми немає доступу до мережі. Вона не використовує аналітики, реклами й облікових записів. Історії показників на диску немає. Серійні номери ніколи не зберігаються й не показуються.</p>
       <h2>Відомості про накопичувач</h2><p>Програма зчитує модель, тип під’єднання, ємність і поточний ідентифікатор диска в macOS, а також показники температури, попередження й лічильники використання за даними SMART, журнал помилок і результати самотестування. Файли на накопичувачі вона не відкриває. Разом із температурними порогами накопичувача macOS передає його серійний номер: програма одразу його стирає, ніколи не зберігає й не показує. Температура за останню годину для графіка зберігається лише в пам’яті та зникає після виходу з програми.</p>
@@ -84,11 +86,15 @@
       <p>Зв’яжіться з нами, якщо маєте запитання про приватність або хочете видалити відомості, якими поділилися електронною поштою. <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/uk/">NVMe Monitor</a><p>Працює локально на Mac. Обліковий запис не потрібен.</p></div>
-    <div><p>Дія «Отримати температуру накопичувача» в «Командах»</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Нижня частина сторінки"><a href="/uk/">Огляд</a><a href="/uk/support/">Підтримка</a><a href="/uk/privacy/" aria-current="page">Приватність</a><a href="/uk/press/">Прескіт</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/uk/">NVMe Monitor</a><p>Працює локально на Mac. Обліковий запис не потрібен.</p></div>
+        <nav aria-label="Нижня частина сторінки"><a href="/uk/">Огляд</a><a href="/uk/support/">Підтримка</a><a href="/uk/privacy/" aria-current="page">Приватність</a><a href="/uk/press/">Прескіт</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Дія «Отримати температуру накопичувача» в «Командах»</p></div>
+    </div>
   </footer>
 </body>
 </html>

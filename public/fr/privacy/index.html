@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/fr/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor affiche un SSD externe connecté, sa température composite, les relevés de ses capteurs et ses données SMART">
+  <meta property="og:image:alt" content="Le panneau de NVMe Monitor : un disque dont la température est en hausse, sa température avec un graphique de la dernière heure, un court résumé et des lignes pour les détails de la température, les détails de l’état, et le journal d’erreurs et les autotests">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
-  <header class="bar masthead">
-    <a class="brand" href="/fr/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Navigation principale"><a href="/fr/" class="desktop-link">Présentation</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/" aria-current="page" class="desktop-link">Confidentialité</a><a href="/fr/press/" class="desktop-link">Dossier de presse</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/fr/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Navigation principale"><a href="/fr/">Présentation</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/" aria-current="page">Confidentialité</a><a href="/fr/press/">Dossier de presse</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Langue</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Système</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Clair</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Sombre</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>Politique de confidentialité</h1>
       <p>Éditeur : Ramiz Kichibekov</p><p>En bref : NVMe Monitor n’a pas accès au réseau. L’application n’utilise ni outils d’analyse, ni publicité, ni compte. Elle ne conserve aucun historique des relevés sur le disque. Les numéros de série ne sont jamais enregistrés ni affichés.</p>
       <h2>Informations sur les disques</h2><p>L’application lit des informations sur le disque telles que le modèle, le type de connexion, la capacité et l’identifiant actuel du disque dans macOS, ainsi que les températures, avertissements et compteurs d’utilisation SMART, le journal des erreurs et les résultats des autotests. Elle n’ouvre aucun fichier du disque. Lorsque l’application lit les seuils de température du disque, macOS les renvoie avec le numéro de série du disque. L’application efface immédiatement ce numéro de série et ne l’enregistre ni ne l’affiche jamais. Les températures de la dernière heure destinées au graphique sont conservées uniquement en mémoire et disparaissent lorsque vous quittez l’application.</p>
@@ -84,11 +86,15 @@
       <p>Contactez-nous pour toute question sur la confidentialité ou pour demander la suppression d’informations que vous avez envoyées par e-mail. <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/fr/">NVMe Monitor</a><p>Fonctionne localement sur votre Mac, sans compte.</p></div>
-    <div><p>Obtenir la température du disque dans Raccourcis</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Pied de page"><a href="/fr/">Présentation</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/" aria-current="page">Confidentialité</a><a href="/fr/press/">Dossier de presse</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/fr/">NVMe Monitor</a><p>Fonctionne localement sur votre Mac, sans compte.</p></div>
+        <nav aria-label="Pied de page"><a href="/fr/">Présentation</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/" aria-current="page">Confidentialité</a><a href="/fr/press/">Dossier de presse</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Obtenir la température du disque dans Raccourcis</p></div>
+    </div>
   </footer>
 </body>
 </html>

@@ -11,17 +11,25 @@ const themeKey = 'nvme-site-theme';
 const unitKey = 'nvme-site-unit';
 const theme = preferences.read(themeKey);
 
+// Dark app images follow the chosen appearance, not only the system one.
+function syncThemedImages(value) {
+  const media = value === 'dark' ? 'all' : value === 'light' ? 'not all' : '(prefers-color-scheme: dark)';
+  for (const source of document.querySelectorAll('source[data-theme-source]')) source.media = media;
+}
+
 function applyTheme(value) {
   if (value === 'light' || value === 'dark') {
     document.documentElement.dataset.theme = value;
   } else {
     delete document.documentElement.dataset.theme;
   }
+  syncThemedImages(value);
 }
 
 applyTheme(theme);
 
 document.addEventListener('DOMContentLoaded', () => {
+  syncThemedImages(theme);
   const header = document.querySelector('.masthead');
   const mobileToggle = header.querySelector('.mobile-toggle');
   const dropdowns = [...document.querySelectorAll('.dropdown')];
@@ -128,57 +136,57 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   bindPreference('theme', themeKey, theme, 'system', applyTheme);
-  const preview = document.querySelector('#smart-preview');
-  if (!preview) return;
+  const preview = document.querySelector('#hero-preview');
+  const units = document.querySelector('#temperature-unit');
+  if (!preview || !units) return;
 
-  const regionalUnit = /-US$/i.test(navigator.language) ? 'fahrenheit' : 'celsius';
-  const previewArt = preview.parentElement;
-  let shouldReplay = true;
-  const readoutObserver = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) {
-      previewArt.removeAttribute('data-readout-active');
-      shouldReplay = true;
-    } else if (shouldReplay && entry.intersectionRatio >= .3) {
-      previewArt.setAttribute('data-readout-active', '');
-      shouldReplay = false;
-    }
-  }, { threshold: [0, .3] });
-  readoutObserver.observe(previewArt);
-
+  const image = preview.querySelector('img');
+  const darkSource = preview.querySelector('source');
+  const buttons = [...units.querySelectorAll('button[data-value]')];
   const motion = matchMedia('(prefers-reduced-motion: no-preference)');
-  let requestedSource = preview.getAttribute('src');
+  const dark = matchMedia('(prefers-color-scheme: dark)');
+  const regionalUnit = /-US$/i.test(navigator.language) ? 'fahrenheit' : 'celsius';
+  let requested;
   let outgoing;
 
-  async function updatePreview(value, initial) {
-    const source = value === 'fahrenheit' ? '/assets/smart-fahrenheit.webp' : '/assets/smart.webp';
-    requestedSource = source;
-    if (initial || !motion.matches) {
-      preview.src = source;
+  function sources(unit) {
+    const suffix = unit === 'fahrenheit' ? 'f' : 'c';
+    return { light: `${preview.dataset.base}-light-${suffix}.webp`, dark: `${preview.dataset.base}-dark-${suffix}.webp` };
+  }
+
+  function show(unit) {
+    const next = sources(unit);
+    darkSource.srcset = next.dark;
+    image.src = next.light;
+  }
+
+  async function updatePreview(unit, initial) {
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.value === unit));
+    requested = unit;
+    if (initial || !motion.matches || !image.complete || !image.naturalWidth) {
+      show(unit);
       return;
     }
 
+    const chosen = document.documentElement.dataset.theme;
     const incoming = new Image();
-    incoming.src = source;
+    incoming.src = sources(unit)[chosen === 'dark' || (chosen !== 'light' && dark.matches) ? 'dark' : 'light'];
     try {
       await incoming.decode();
     } catch {
+      show(unit);
       return;
     }
-    if (source !== requestedSource || source === preview.getAttribute('src')) return;
+    if (unit !== requested) return;
 
     outgoing?.remove();
-    if (!motion.matches || !preview.complete || !preview.naturalWidth) {
-      preview.src = source;
-      return;
-    }
-
-    const previous = preview.cloneNode();
+    const previous = preview.cloneNode(true);
     previous.removeAttribute('id');
-    previous.alt = '';
+    previous.querySelector('img').alt = '';
     previous.classList.add('preview-outgoing');
     preview.after(previous);
     outgoing = previous;
-    preview.src = source;
+    show(unit);
     previous.animate([{ opacity: 1 }, { opacity: 0 }], {
       duration: 320,
       easing: 'ease-out',
@@ -189,8 +197,13 @@ document.addEventListener('DOMContentLoaded', () => {
     };
   }
 
-  motion.addEventListener('change', () => {
-    if (!motion.matches) outgoing?.remove();
+  const saved = preferences.read(unitKey);
+  updatePreview(buttons.some(button => button.dataset.value === saved) ? saved : regionalUnit, true);
+  units.hidden = false;
+  units.addEventListener('click', event => {
+    const button = event.target.closest('button[data-value]');
+    if (!button || button.getAttribute('aria-pressed') === 'true') return;
+    preferences.save(unitKey, button.dataset.value);
+    updatePreview(button.dataset.value, false);
   });
-  bindPreference('temperature-unit', unitKey, preferences.read(unitKey), regionalUnit, updatePreview);
 });

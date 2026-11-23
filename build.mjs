@@ -27,6 +27,9 @@ const locales = {
   vi: 'Tiếng Việt', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文',
 };
 const pages = ['home', 'support', 'privacy', 'press'];
+// The Apple Intelligence summary is not offered in mainland China, so these locales never mention it.
+const withoutOnDeviceSummary = new Set(['zh-Hans']);
+const renders = JSON.parse(await readFile(join(root, 'app-renders.json'), 'utf8'));
 const storePublished = process.argv.includes('--published-store');
 const storeBadges = new Map();
 if (storePublished) {
@@ -121,10 +124,9 @@ function navigation(locale, page, strings, footer = false) {
   const item = (id, label, css = '') =>
     `<a href="${route(locale, id)}"${page === id ? ' aria-current="page"' : ''}${css}>${label}</a>`;
   const start = !footer && page === 'home'
-    ? `<a class="desktop-link" href="#compatibility">${strings.compatibility}</a>`
-    : item('home', strings.overview, footer ? '' : ' class="desktop-link"');
-  return [start, item('support', strings.support), item('privacy', strings.privacy, footer ? '' : ' class="desktop-link"'),
-    item('press', strings.press, footer ? '' : ' class="desktop-link"')].join('');
+    ? `<a href="#compatibility">${strings.compatibility}</a>`
+    : item('home', strings.overview);
+  return [start, item('support', strings.support), item('privacy', strings.privacy), item('press', strings.press)].join('');
 }
 
 function icon(name) {
@@ -166,6 +168,14 @@ function storeLink(locale) {
   return `<a class="store-badge" href="${appStore}"><img src="${badge.url}" alt="${copy[locale].ui.badgeAlt}" width="${badge.width}" height="${badge.height}"></a>`;
 }
 
+// Images cropped from the app's own renders by tools/app-renders.py, at 2x.
+function appImage(locale, name, alt, { variant = '', eager = false, id = '' } = {}) {
+  const set = renders[locale] ? locale : 'en';
+  const base = `/assets/app/${set.toLowerCase()}/${name}`;
+  const [width, height] = renders[set][`${name}-light${variant}`];
+  return `<picture${id ? ` id="${id}" data-base="${base}"` : ''}><source srcset="${base}-dark${variant}.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="${base}-light${variant}.webp" width="${width / 2}" height="${height / 2}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"${set === locale ? '' : ' lang="en"'} alt="${alt}"></picture>`;
+}
+
 function layout(locale, page, body) {
   const strings = copy[locale];
   const ui = strings.ui;
@@ -203,88 +213,141 @@ function layout(locale, page, body) {
 </head>
 <body${page === 'home' ? ' class="page-home"' : ''}>
   <a class="skip" href="#main">${ui.skip}</a>
-  <header class="bar masthead">
-    <a class="brand" href="${route(locale, 'home')}"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>${ui.menu}</span>${icon('menu')}${icon('close')}</button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="${ui.mainNav}">${navigation(locale, page, ui)}</nav>
-      ${controls(locale, page, ui)}
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="${route(locale, 'home')}"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>${ui.menu}</span>${icon('menu')}${icon('close')}</button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="${ui.mainNav}">${navigation(locale, page, ui)}</nav>
+        ${controls(locale, page, ui)}
+      </div>
     </div>
   </header>
   <main id="main">
 ${body}
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="${route(locale, 'home')}">NVMe Monitor</a>${page === 'home' ? '' : `<p>${ui.local}</p>`}</div>
-    ${page === 'home' ? '' : `<div><p>${ui.shortcuts}</p><a href="mailto:${email}">${email}</a></div>
-    `}<nav aria-label="${ui.footerNav}">${navigation(locale, page, ui, true)}</nav>${page === 'home' ? '' : `\n    ${storeLink(locale)}`}
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="${route(locale, 'home')}">NVMe Monitor</a><p>${ui.local}</p></div>
+        <nav aria-label="${ui.footerNav}">${navigation(locale, page, ui, true)}</nav>
+        ${storeLink(locale)}
+      </div>
+      <div class="footer-meta"><a href="mailto:${email}">${email}</a><p>${ui.shortcuts}</p></div>
+    </div>
   </footer>
 </body>
 </html>
 `;
 }
 
-function home(locale, { ui, home: t }) {
-  const feature = key => `<div>${icon(key)}<h3>${t[key]}</h3><p>${t[key + 'Body']}</p></div>`;
+function sectionHeader(id, eyebrow, title, lead) {
+  return `<header class="section-header"><p class="eyebrow">${eyebrow}</p><h2 id="${id}">${title}</h2>${lead ? `<p class="lead">${lead}</p>` : ''}</header>`;
+}
+
+function home(locale, { ui, home: t, support }) {
   const requirement = key => `<div><dt>${t[key]}</dt><dd>${t[key + 'Body']}</dd></div>`;
-  const titleGap = /^(ja|zh-)/.test(locale) ? '' : ' ';
-  const unitOptions = preference('temperature-unit', ui.unit, [
-    ['celsius', `${ui.celsius} (°C)`], ['fahrenheit', `${ui.fahrenheit} (°F)`],
-  ], 'celsius');
+  const points = (group, keys) => `<ul class="points">${keys.map(key =>
+    `<li>${icon('check')}<div><h3>${group[key]}</h3><p>${group[key + 'Body']}</p></div></li>`).join('')}</ul>`;
+  const featureRow = (id, image, group, keys, stageFirst) => `
+    <section class="feature-row${stageFirst ? ' stage-first' : ''}" aria-labelledby="${id}">
+      <div class="feature-copy">
+        ${sectionHeader(id, group.eyebrow, group.title, group.lead)}
+        ${points(group, keys)}
+      </div>
+      <div class="stage stage-${image}">${appImage(locale, image, group.alt)}</div>
+    </section>`;
+  const card = ([key, glyph]) =>
+    `<li><span class="icon-tile">${icon(glyph)}</span><h3>${t.across[key]}</h3><p>${t.across[key + 'Body']}</p></li>`;
+  const fact = key => `<li>${icon('lock')}<h3>${t.privacy[key]}</h3><p>${t.privacy[key + 'Body']}</p></li>`;
+  const requirementLine = `${t.macBody} ${ui.local}`;
+  const summary = withoutOnDeviceSummary.has(locale) ? '' : `
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          ${sectionHeader('summary', t.summary.eyebrow, t.summary.title, t.summary.lead)}
+          <p class="note">${t.summary.note}</p>
+        </div>
+        <figure class="summary-card">${appImage(locale, 'summary', t.summary.alt)}<figcaption>${t.summary.caption}</figcaption></figure>
+      </div>
+    </section>`;
   return `    <section class="hero">
       <div class="hero-copy">
-        <h1><span>${t.headlineFirst}</span>${titleGap}<span>${t.headlineSecond}</span></h1>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>${t.headline}</h1>
         <p class="intro">${t.intro}</p>
         <div class="hero-actions">
           ${storeLink(locale)}
           <a class="button" href="#compatibility">${t.check}</a>
         </div>
-        <p class="hero-requirement">${t.macBody}</p>
+        <p class="hero-requirement">${requirementLine}</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">${t.preview}</span>
-          ${unitOptions}
-        </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="${t.heroAlt}"></div>
-          <figcaption>${t.example}</figcaption>
-        </figure>
-      </div>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art">${appImage(locale, 'hero', t.heroAlt, { variant: '-c', eager: true, id: 'hero-preview' })}</div></div>
+        <figcaption class="stage-caption">
+          <span>${t.example}</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="${ui.unit}" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="${ui.celsius}">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="${ui.fahrenheit}">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>${featureRow('temperature', 'temperature', t.temp, ['sensors', 'slowdowns', 'limits', 'chart'], true)}${
+    featureRow('health', 'health', t.health, ['warnings', 'counters', 'logs'], false)}${
+    featureRow('alerts', 'alerts', t.alerts, ['actions', 'groups', 'focus', 'sensitive'], true)}${summary}
+    <section class="across" aria-labelledby="across">
+      ${sectionHeader('across', t.across.eyebrow, t.across.title, t.across.lead)}
+      <div class="stage stage-widgets" role="img" aria-label="${t.across.alt}">${appImage(locale, 'widget-small', '')}${appImage(locale, 'widget-medium', '')}</div>
+      <ul class="card-grid">${[['widgets', 'chart'], ['controls', 'gauge'], ['shortcuts', 'shortcuts'],
+    ['eject', 'eject'], ['languages', 'info'], ['lowPower', 'bolt']].map(card).join('')}</ul>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">${t.features}</h2>
-      <div class="columns">${['temperature', 'smart', 'alerts'].map(feature).join('')}</div>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        ${sectionHeader('privacy', ui.privacy, t.privacy.title, t.privacy.lead)}
+        <ul class="facts">${['network', 'analytics', 'history', 'serial'].map(fact).join('')}</ul>
+        <a class="text-link" href="${route(locale, 'privacy')}">${support.policy}</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">${t.compatibilityHeading}</h2></div>
-        <div class="requirements">
-          <dl>${['mac', 'drive', 'enclosure'].map(requirement).join('')}</dl>
-          <a href="${route(locale, 'support')}#missing-drive">${t.missing}</a>
-        </div>
+      ${sectionHeader('compatibility-title', ui.compatibility, t.compatibilityHeading)}
+      <div class="requirements">
+        <dl class="fact-rows">${['mac', 'drive', 'enclosure'].map(requirement).join('')}</dl>
+        <a class="text-link" href="${route(locale, 'support')}#missing-drive">${t.missing}</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">${t.download.title}</h2>
+        <p class="lead">${t.download.lead}</p>
+        ${storeLink(locale)}
+        <p class="note">${requirementLine}</p>
       </div>
     </section>`;
 }
 
 function support(locale, { support: t }) {
+  const topic = (key, id = '') =>
+    `<section class="topic"><h2${id ? ` id="${id}"` : ''}>${t[key]}</h2><p>${t[key + 'Body']}</p></section>`;
   return `    <article>
-      <h1>${t.heading}</h1>
-      <p>${t.intro}</p>
-      <p><a class="button" href="mailto:${email}">${t.email} · <bdi>${email}</bdi></a></p>
-      <h2 id="compatibility">${t.compatibility}</h2><p>${t.compatibilityBody}</p>
-      <h2 id="missing-drive">${t.missing}</h2>
-      <ol><li>${t.step1}</li><li>${t.step2}</li><li>${t.step3}</li></ol>
-      <h2>${t.notifications}</h2><p>${t.notificationsBody}</p>
-      <h2>${t.diagnostics}</h2><p>${t.diagnosticsBody}</p>
-      <p><a href="${route(locale, 'privacy')}">${t.policy}</a></p>
+      <header class="page-header">
+        <h1>${t.heading}</h1>
+        <p class="lede">${t.intro}</p>
+        <p><a class="button" href="mailto:${email}">${t.email} · <bdi>${email}</bdi></a></p>
+      </header>
+      ${topic('compatibility', 'compatibility')}
+      <section class="topic"><h2 id="missing-drive">${t.missing}</h2>
+        <ol class="steps"><li>${t.step1}</li><li>${t.step2}</li><li>${t.step3}</li></ol></section>
+      <section class="topic"><h2>${t.notifications}</h2><p>${t.notificationsBody}</p><p>${t.focusBody}</p></section>
+      ${topic('widgets')}${withoutOnDeviceSummary.has(locale) ? '' : `
+      ${topic('summary')}`}
+      ${topic('logs')}
+      ${topic('diagnostics')}
+      <p><a class="text-link" href="${route(locale, 'privacy')}">${t.policy}</a></p>
     </article>`;
 }
 
 function privacy(_locale, { privacy: t }) {
   const sections = ['readings', 'stored', 'summary', 'shortcuts', 'eject', 'diagnostics', 'email',
     'notifications', 'choices', 'network', 'website'];
-  return `    <article>
+  return `    <article class="policy">
       <h1>${t.heading}</h1>
       <p>${t.publisher}</p><p>${t.intro}</p>
       ${sections.map(key => `<h2>${t[key]}</h2><p>${t[key + 'Body']}</p>`).join('\n      ')}
@@ -299,27 +362,29 @@ function press(_locale, { ui, home, press: t }) {
     [t.languages, t.languagesBody], [ui.compatibility, t.compatibilityBody], [ui.privacy, t.privacyBody],
   ];
   const shots = [
-    ['smart', 472, 560], ['settings', 640, 417], ['alerts', 640, 417],
+    ['smart', 420, 665], ['settings', 890, 460], ['alerts', 890, 760],
   ];
   const gallery = shots.map(([key, width, height]) => {
     const asset = `/press/nvme-monitor-${key}`;
-    return `<li><a href="${asset}.png"><img src="${asset}.webp" width="${width}" height="${height}" loading="lazy" alt="${t[key]}"></a><p>${t[key]}</p></li>`;
+    return `<li class="shot-${key}"><a class="stage" href="${asset}.png"><img src="${asset}.webp" width="${width}" height="${height}" loading="lazy" lang="en" alt="${t[key]}"></a><p>${t[key]}</p></li>`;
   });
   return `    <article class="press">
-      <h1>${t.heading}</h1><p class="lede">${t.lede}</p>
-      <p><a class="button" href="/press/nvme-monitor-press-kit.zip" download>${t.zip}</a></p>
-      <h2>${t.facts}</h2>
-      <dl class="press-facts">${facts.map(([label, value]) => `<dt>${label}</dt><dd>${value}</dd>`).join('')}</dl>
-      <p><a href="/press/nvme-monitor-fact-sheet.txt" download>${t.factDownload}</a></p>
-      <h2>${t.about}</h2><p>${t.aboutBody}</p>
-      <h2>${t.screenshots}</h2><p>${t.screenshotIntro}</p>
-      <ul class="press-gallery">${gallery.join('')}</ul>
-      <h2>${t.icon}</h2>
-      <p><img src="/press/nvme-monitor-icon.png" alt="${t.icon}" width="112" height="112" loading="lazy"></p>
-      <p><a href="/press/nvme-monitor-icon.png" download>${t.downloadPng}</a> · <a href="/press/nvme-monitor-icon.icns" download>${t.downloadIcns}</a></p>
-      <h2>${t.contact}</h2>
-      <p><a href="mailto:${email}?subject=NVMe%20Monitor%20press">${email}</a></p>
-      <p class="muted">${t.editorial}</p>
+      <header class="page-header">
+        <h1>${t.heading}</h1><p class="lede">${t.lede}</p>
+        <p><a class="button" href="/press/nvme-monitor-press-kit.zip" download>${t.zip}</a></p>
+      </header>
+      <section><h2>${t.facts}</h2>
+      <dl class="fact-rows">${facts.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>
+      <p><a class="text-link" href="/press/nvme-monitor-fact-sheet.txt" download>${t.factDownload}</a></p></section>
+      <section><h2>${t.about}</h2><p>${t.aboutBody}</p></section>
+      <section><h2>${t.screenshots}</h2><p>${t.screenshotIntro}</p>
+      <ul class="press-gallery">${gallery.join('')}</ul></section>
+      <section><h2>${t.icon}</h2>
+      <p><img class="press-icon" src="/press/nvme-monitor-icon.png" alt="${t.icon}" width="112" height="112" loading="lazy"></p>
+      <p class="downloads"><a class="text-link" href="/press/nvme-monitor-icon.png" download>${t.downloadPng}</a> <a class="text-link" href="/press/nvme-monitor-icon.icns" download>${t.downloadIcns}</a></p></section>
+      <section><h2>${t.contact}</h2>
+      <p><a class="text-link" href="mailto:${email}?subject=NVMe%20Monitor%20press">${email}</a></p>
+      <p class="muted">${t.editorial}</p></section>
     </article>`;
 }
 

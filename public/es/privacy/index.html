@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/es/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor muestra un SSD externo conectado, su temperatura compuesta, las de sus sensores y sus datos SMART">
+  <meta property="og:image:alt" content="El panel de NVMe Monitor: una unidad que se está calentando, su temperatura con un gráfico de la última hora, un breve resumen y filas para los detalles de temperatura, los detalles del estado, y el registro de errores y las autopruebas">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
-  <header class="bar masthead">
-    <a class="brand" href="/es/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menú</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Navegación principal"><a href="/es/" class="desktop-link">Descripción general</a><a href="/es/support/">Soporte</a><a href="/es/privacy/" aria-current="page" class="desktop-link">Privacidad</a><a href="/es/press/" class="desktop-link">Kit de prensa</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/es/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menú</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Navegación principal"><a href="/es/">Descripción general</a><a href="/es/support/">Soporte</a><a href="/es/privacy/" aria-current="page">Privacidad</a><a href="/es/press/">Kit de prensa</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Idioma</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Sistema</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Clara</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Oscura</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>Política de privacidad</h1>
       <p>Editor: Ramiz Kichibekov</p><p>En resumen: NVMe Monitor no tiene acceso a la red. No utiliza analítica, publicidad ni cuentas. No guarda en el disco un historial de lecturas. Los números de serie nunca se guardan ni se muestran.</p>
       <h2>Información de las unidades</h2><p>La aplicación lee datos de la unidad como el modelo, el tipo de conexión, la capacidad y el identificador actual del disco en macOS, además de las temperaturas, advertencias y contadores de uso de SMART, el registro de errores y los resultados de las autopruebas. No abre archivos de la unidad. Cuando la aplicación lee los límites de temperatura de la unidad, macOS los devuelve junto con su número de serie. La aplicación borra el número de serie de inmediato y nunca lo guarda ni lo muestra. Las temperaturas de la última hora para el gráfico se conservan solo en la memoria y desaparecen al salir de la aplicación.</p>
@@ -84,11 +86,15 @@
       <p>Contacta con nosotros si tienes preguntas sobre privacidad o si quieres solicitar la eliminación de información que hayas compartido por correo. <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/es/">NVMe Monitor</a><p>Funciona en tu Mac. No necesitas una cuenta.</p></div>
-    <div><p>Obtener la temperatura de la unidad en Atajos</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Pie de página"><a href="/es/">Descripción general</a><a href="/es/support/">Soporte</a><a href="/es/privacy/" aria-current="page">Privacidad</a><a href="/es/press/">Kit de prensa</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/es/">NVMe Monitor</a><p>Funciona en tu Mac. No necesitas una cuenta.</p></div>
+        <nav aria-label="Pie de página"><a href="/es/">Descripción general</a><a href="/es/support/">Soporte</a><a href="/es/privacy/" aria-current="page">Privacidad</a><a href="/es/press/">Kit de prensa</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Obtener la temperatura de la unidad en Atajos</p></div>
+    </div>
   </footer>
 </body>
 </html>

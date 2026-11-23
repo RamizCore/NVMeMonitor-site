@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/it/">
@@ -36,18 +36,19 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor mostra un SSD esterno collegato con temperatura composita, temperature dei sensori e dati SMART">
+  <meta property="og:image:alt" content="Il pannello di NVMe Monitor: un’unità che si sta scaldando, la sua temperatura con il grafico dell’ultima ora, un breve riepilogo e le righe per i dettagli sulla temperatura, i dettagli sullo stato e il registro errori e gli autotest">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NVMe Monitor","url":"https://nvmemonitor.app/it/","inLanguage":"it","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 27+","description":"Controlla la temperatura e lo stato SMART degli SSD NVMe esterni nella barra dei menu del Mac. Monitora le unità compatibili, imposta avvisi locali e leggi la temperatura in Comandi Rapidi.","image":"https://nvmemonitor.app/assets/social.jpg"}</script>
 </head>
 <body class="page-home">
   <a class="skip" href="#main">Vai al contenuto</a>
-  <header class="bar masthead">
-    <a class="brand" href="/it/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Navigazione principale"><a class="desktop-link" href="#compatibility">Compatibilità</a><a href="/it/support/">Supporto</a><a href="/it/privacy/" class="desktop-link">Privacy</a><a href="/it/press/" class="desktop-link">Kit stampa</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/it/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Navigazione principale"><a href="#compatibility">Compatibilità</a><a href="/it/support/">Supporto</a><a href="/it/privacy/">Privacy</a><a href="/it/press/">Kit stampa</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Lingua</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -64,55 +65,97 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Sistema</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Chiaro</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Scuro</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1><span>Tieni d’occhio</span> <span>la temperatura del tuo SSD.</span></h1>
-        <p class="intro">Controlla la temperatura e lo stato SMART delle unità NVMe esterne direttamente dalla barra dei menu del Mac.</p>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>Scopri quando il tuo SSD si scalda.</h1>
+        <p class="intro">Temperatura, rallentamenti dovuti al calore e stato SMART delle unità NVMe esterne, direttamente nella barra dei menu del Mac.</p>
         <div class="hero-actions">
           <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
           <a class="button" href="#compatibility">Verifica la compatibilità</a>
         </div>
-        <p class="hero-requirement">macOS 27 o successivo.</p>
+        <p class="hero-requirement">macOS 27 o successivo. Funziona in locale sul Mac, senza bisogno di un account.</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">Anteprima dell’app</span>
-          <div class="control control-temperature-unit" hidden>
-        <span class="control-caption" id="temperature-unit-label">Unità di temperatura</span>
-        <details class="dropdown" id="temperature-unit">
-          <summary class="dropdown-trigger" aria-labelledby="temperature-unit-label temperature-unit-value">
-            <span id="temperature-unit-value" class="dropdown-value">Celsius (°C)</span><span class="glyph glyph-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="celsius" aria-pressed="true">Celsius (°C)</button></li><li><button type="button" dir="auto" data-value="fahrenheit" aria-pressed="false">Fahrenheit (°F)</button></li></ul>
-        </details>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art"><picture id="hero-preview" data-base="/assets/app/it/hero"><source srcset="/assets/app/it/hero-dark-c.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/hero-light-c.webp" width="420" height="701" fetchpriority="high" decoding="async" alt="Il pannello di NVMe Monitor: un’unità che si sta scaldando, la sua temperatura con il grafico dell’ultima ora, un breve riepilogo e le righe per i dettagli sulla temperatura, i dettagli sullo stato e il registro errori e gli autotest"></picture></div></div>
+        <figcaption class="stage-caption">
+          <span>Esempio di lettura SMART / NVMe esterno da 2 TB</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="Unità di temperatura" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="Celsius">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="Fahrenheit">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="temperature">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Temperatura</p><h2 id="temperature">Scopri se il calore ha rallentato la tua unità.</h2><p class="lead">Non un solo numero. Tutti i sensori indicati dall’unità e gli effetti del calore.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Temperatura composita e tutti i sensori indicati</h3><p>La temperatura composita e ogni sensore indicato dall’unità, con il nome del più caldo.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Rallentamenti, contati</h3><p>Quante volte l’unità ha rallentato per raffreddarsi, e per quanto tempo.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Il tuo avviso accanto ai limiti propri dell’unità</h3><p>Confronta il tuo avviso con le temperature di avviso e critica indicate dall’unità stessa e guarda il tempo trascorso oltre questi limiti.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>L’ultima ora in un grafico</h3><p>Conservata solo in memoria. Nulla viene scritto sul disco.</p></div></li></ul>
       </div>
+      <div class="stage stage-temperature"><picture><source srcset="/assets/app/it/temperature-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/temperature-light.webp" width="384" height="662" loading="lazy" decoding="async" alt="Dettagli sulla temperatura nel pannello: il tuo avviso e i limiti dell’unità, tutti i sensori, il numero di rallentamenti e il tempo oltre i limiti dell’unità"></picture></div>
+    </section>
+    <section class="feature-row" aria-labelledby="health">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Stato SMART</p><h2 id="health">Lo stato dell’unità in parole semplici.</h2><p class="lead">Ciò che l’unità segnala su sé stessa, senza flag esadecimali.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Avvisi critici, spiegati</h3><p>Riserva insufficiente, sola lettura, affidabilità ridotta: ogni avviso è spiegato per esteso.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Riserva, usura e contatori</h3><p>Riserva disponibile, vita utile consumata, tempo di accensione, spegnimenti non sicuri, dati letti e scritti.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Registro errori e risultati degli autotest</h3><p>L’app mostra ciò che l’unità ha registrato. Non avvia mai un autotest, una formattazione o una sanitizzazione.</p></div></li></ul>
+      </div>
+      <div class="stage stage-health"><picture><source srcset="/assets/app/it/health-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/health-light.webp" width="384" height="703" loading="lazy" decoding="async" alt="Dettagli sullo stato nel pannello: ciò che l’unità segnala, riserva disponibile, vita utile consumata e contatori di utilizzo"></picture></div>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="alerts">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Avvisi</p><h2 id="alerts">Avvisi che rispettano la tua attenzione.</h2><p class="lead">Imposta una temperatura di avviso o usa quella consigliata dall’unità.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Azioni nella notifica</h3><p>Apri NVMe Monitor o silenzia quell’unità per un’ora, direttamente dall’avviso.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Raggruppati per unità</h3><p>Ogni unità ha il proprio gruppo nel Centro Notifiche.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Filtro Full immersion</h3><p>Silenzia gli avvisi di temperatura durante una Full immersion e mantieni quelli critici sullo stato.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Notifiche urgenti per gli avvisi critici sullo stato</h3><p>Gli avvisi critici sullo stato possono comparire durante una Full immersion. Gli avvisi di temperatura mai.</p></div></li></ul>
+      </div>
+      <div class="stage stage-alerts"><picture><source srcset="/assets/app/it/alerts-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/alerts-light.webp" width="642.5" height="350.5" loading="lazy" decoding="async" alt="Impostazioni delle notifiche in NVMe Monitor: azioni, raggruppamento, invio come notifiche urgenti e filtro Full immersion"></picture></div>
+    </section>
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          <header class="section-header"><p class="eyebrow">Riepilogo sul dispositivo</p><h2 id="summary">Un breve riepilogo, scritto sul tuo Mac.</h2><p class="lead">Con Apple Intelligence, NVMe Monitor riassume lo stato di un’unità in poche frasi. Il riepilogo è scritto sul tuo Mac. Non viene inviato nulla.</p></header>
+          <p class="note">Se Apple Intelligence è disattivata o non disponibile, viene mostrato un riepilogo di base.</p>
         </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="NVMe Monitor mostra un SSD esterno collegato con temperatura composita, temperature dei sensori e dati SMART"></div>
-          <figcaption>Esempio di lettura SMART / NVMe esterno da 2 TB</figcaption>
-        </figure>
+        <figure class="summary-card"><picture><source srcset="/assets/app/it/summary-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/summary-light.webp" width="384" height="116" loading="lazy" decoding="async" alt="La scheda Riepilogo nel pannello con poche frasi sullo stato dell’unità"></picture><figcaption>Qui è mostrato il riepilogo di base.</figcaption></figure>
       </div>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">Tutte le unità collegate in un solo menu.</h2>
-      <div class="columns"><div><span class="glyph glyph-temperature" aria-hidden="true"></span><h3>Temperatura</h3><p>Visualizza la temperatura composita e quella degli altri sensori segnalati dall’unità.</p></div><div><span class="glyph glyph-smart" aria-hidden="true"></span><h3>Stato SMART</h3><p>Controlla in un unico punto usura, capacità di riserva, ore di funzionamento ed errori del supporto.</p></div><div><span class="glyph glyph-alerts" aria-hidden="true"></span><h3>Avvisi locali</h3><p>Imposta una soglia di temperatura e ricevi una notifica quando un’unità segnala un problema.</p></div></div>
+    <section class="across" aria-labelledby="across">
+      <header class="section-header"><p class="eyebrow">In tutto macOS</p><h2 id="across">C’è quando ti serve.</h2><p class="lead">Dai un’occhiata a un widget, chiedi a Siri o espelli un’unità dalla barra dei menu.</p></header>
+      <div class="stage stage-widgets" role="img" aria-label="Il widget Temperatura unità nelle dimensioni piccola e media"><picture><source srcset="/assets/app/it/widget-small-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/widget-small-light.webp" width="170" height="170" loading="lazy" decoding="async" alt=""></picture><picture><source srcset="/assets/app/it/widget-medium-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/it/widget-medium-light.webp" width="364" height="170" loading="lazy" decoding="async" alt=""></picture></div>
+      <ul class="card-grid"><li><span class="icon-tile"><span class="glyph glyph-chart" aria-hidden="true"></span></span><h3>Widget</h3><p>Piccolo, medio e grande. I widget mostrano l’ultima lettura effettuata dall’app.</p></li><li><span class="icon-tile"><span class="glyph glyph-gauge" aria-hidden="true"></span></span><h3>Centro di Controllo</h3><p>«Temperatura unità» e «Aggiorna unità» come controlli nel Centro di Controllo.</p></li><li><span class="icon-tile"><span class="glyph glyph-shortcuts" aria-hidden="true"></span></span><h3>Comandi Rapidi, Siri e Spotlight</h3><p>Ottieni la temperatura o lo stato di un’unità, elenca le unità collegate o controlla se una si sta surriscaldando.</p></li><li><span class="icon-tile"><span class="glyph glyph-eject" aria-hidden="true"></span></span><h3>Espelli dalla barra dei menu</h3><p>Espelli un’unità senza aprire il Finder. L’app chiede conferma se l’unità è calda o è stata appena usata.</p></li><li><span class="icon-tile"><span class="glyph glyph-info" aria-hidden="true"></span></span><h3>17 lingue</h3><p>Completamente localizzata, incluso l’arabo con scrittura da destra a sinistra.</p></li><li><span class="icon-tile"><span class="glyph glyph-bolt" aria-hidden="true"></span></span><h3>Risparmio energetico</h3><p>In modalità Risparmio energetico, le unità vengono lette al massimo una volta al minuto.</p></li></ul>
+    </section>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        <header class="section-header"><p class="eyebrow">Privacy</p><h2 id="privacy">Le tue letture restano sul tuo Mac.</h2><p class="lead">Nessun accesso alla rete, nessun account, nessun dato raccolto.</p></header>
+        <ul class="facts"><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Niente rete</h3><p>L’app non effettua connessioni di rete.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Nessuno strumento di analisi</h3><p>Nessun tracciamento, nessuna pubblicità, nessun account.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Nessuna cronologia sul disco</h3><p>Il grafico dell’ultima ora resta in memoria. I widget ricevono solo l’ultima lettura.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Nessun numero di serie</h3><p>I numeri di serie non vengono mai memorizzati né mostrati.</p></li></ul>
+        <a class="text-link" href="/it/privacy/">Leggi l’informativa sulla privacy</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">La mia unità è compatibile?</h2></div>
-        <div class="requirements">
-          <dl><div><dt>Mac</dt><dd>macOS 27 o successivo.</dd></div><div><dt>Unità</dt><dd>SSD NVMe esterno.</dd></div><div><dt>Box esterno</dt><dd>Thunderbolt o USB4 con accesso NVMe nativo. La disponibilità dei dati SMART dipende dal box.</dd></div></dl>
-          <a href="/it/support/#missing-drive">Perché la mia unità non compare?</a>
-        </div>
+      <header class="section-header"><p class="eyebrow">Compatibilità</p><h2 id="compatibility-title">La mia unità è compatibile?</h2></header>
+      <div class="requirements">
+        <dl class="fact-rows"><div><dt>Mac</dt><dd>macOS 27 o successivo.</dd></div><div><dt>Unità</dt><dd>SSD NVMe esterno.</dd></div><div><dt>Box esterno</dt><dd>Thunderbolt o USB4 con accesso NVMe nativo. La disponibilità dei dati SMART dipende dal box.</dd></div></dl>
+        <a class="text-link" href="/it/support/#missing-drive">Perché la mia unità non compare?</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">Tieni d’occhio ogni unità esterna.</h2>
+        <p class="lead">Un solo elemento nella barra dei menu. Tutte le tue unità NVMe esterne.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+        <p class="note">macOS 27 o successivo. Funziona in locale sul Mac, senza bisogno di un account.</p>
       </div>
     </section>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/it/">NVMe Monitor</a></div>
-    <nav aria-label="Piè di pagina"><a href="/it/" aria-current="page">Panoramica</a><a href="/it/support/">Supporto</a><a href="/it/privacy/">Privacy</a><a href="/it/press/">Kit stampa</a></nav>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/it/">NVMe Monitor</a><p>Funziona in locale sul Mac, senza bisogno di un account.</p></div>
+        <nav aria-label="Piè di pagina"><a href="/it/" aria-current="page">Panoramica</a><a href="/it/support/">Supporto</a><a href="/it/privacy/">Privacy</a><a href="/it/press/">Kit stampa</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Ottieni la temperatura dell’unità in Comandi Rapidi</p></div>
+    </div>
   </footer>
 </body>
 </html>

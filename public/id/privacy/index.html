@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/id/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor menampilkan SSD eksternal yang terhubung, suhu gabungan, suhu tiap sensor, dan data SMART">
+  <meta property="og:image:alt" content="Popover NVMe Monitor: drive yang mulai hangat, suhunya dengan grafik satu jam terakhir, ringkasan singkat, serta baris detail suhu, detail kondisi, dan log kesalahan dan uji mandiri">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Lewati ke konten</a>
-  <header class="bar masthead">
-    <a class="brand" href="/id/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Navigasi utama"><a href="/id/" class="desktop-link">Ikhtisar</a><a href="/id/support/">Dukungan</a><a href="/id/privacy/" aria-current="page" class="desktop-link">Privasi</a><a href="/id/press/" class="desktop-link">Kit pers</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/id/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Navigasi utama"><a href="/id/">Ikhtisar</a><a href="/id/support/">Dukungan</a><a href="/id/privacy/" aria-current="page">Privasi</a><a href="/id/press/">Kit pers</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Bahasa</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Ikuti sistem</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Terang</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Gelap</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>Kebijakan Privasi</h1>
       <p>Penerbit: Ramiz Kichibekov</p><p>Singkatnya: NVMe Monitor tidak memiliki akses jaringan. Aplikasi tidak menggunakan analitik, iklan, atau akun. Aplikasi tidak menyimpan riwayat pembacaan di disk. Nomor seri tidak pernah disimpan atau ditampilkan.</p>
       <h2>Informasi drive</h2><p>Aplikasi membaca informasi perangkat seperti model, jenis koneksi, kapasitas, dan pengenal disk macOS saat ini, serta suhu, peringatan, dan penghitung penggunaan dari SMART, log kesalahan, dan hasil uji mandiri. Aplikasi tidak membuka berkas di drive. Saat aplikasi membaca batas suhu drive, macOS mengembalikannya bersama nomor seri drive. Aplikasi langsung menghapus nomor seri tersebut dan tidak pernah menyimpan atau menampilkannya. Suhu satu jam terakhir untuk grafik hanya disimpan di memori dan hilang saat aplikasi ditutup.</p>
@@ -84,11 +86,15 @@
       <p>Hubungi kami jika Anda memiliki pertanyaan tentang privasi atau ingin meminta penghapusan informasi yang dibagikan melalui email. <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/id/">NVMe Monitor</a><p>Berjalan secara lokal di Mac Anda. Tidak perlu akun.</p></div>
-    <div><p>Ambil Suhu Drive di Pintasan</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Bagian bawah halaman"><a href="/id/">Ikhtisar</a><a href="/id/support/">Dukungan</a><a href="/id/privacy/" aria-current="page">Privasi</a><a href="/id/press/">Kit pers</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/id/">NVMe Monitor</a><p>Berjalan secara lokal di Mac Anda. Tidak perlu akun.</p></div>
+        <nav aria-label="Bagian bawah halaman"><a href="/id/">Ikhtisar</a><a href="/id/support/">Dukungan</a><a href="/id/privacy/" aria-current="page">Privasi</a><a href="/id/press/">Kit pers</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Ambil Suhu Drive di Pintasan</p></div>
+    </div>
   </footer>
 </body>
 </html>

@@ -2,13 +2,13 @@ NVMe Monitor for macOS
 
 Developer: Ramiz Kichibekov
 Platform: macOS 27 or later
-Version: 1.0, in preparation for the Mac App Store
+Version: 1.1.0, in preparation for the Mac App Store
 App interface: 17 languages
 Website: https://nvmemonitor.app/
 Contact: support@nvmemonitor.app
 
-NVMe Monitor puts the temperature of an external NVMe SSD in the Mac menu bar and shows SMART readings, usage counters, and local warnings for each compatible connected drive. It supports the Get Drive Temperature action in Shortcuts.
+NVMe Monitor puts the temperature of an external NVMe SSD in the Mac menu bar. The popover shows each compatible connected drive: every reported temperature sensor, heat slowdowns, the drive's own temperature limits, a chart of the last hour, SMART health in plain words, usage counters, the error log and self-test results. Local alerts, a Drive Temperature widget, Control Center controls and Shortcuts actions are included.
 
-The app requires an external NVMe SSD in an enclosure that exposes native NVMe to macOS. SMART compatibility depends on the enclosure. Monitoring runs locally and requires no account.
+The app requires an external NVMe SSD in an enclosure that exposes native NVMe to macOS. SMART compatibility depends on the enclosure. Monitoring runs locally and requires no account. The app makes no network connections. Serial numbers are never stored or shown.
 
-Screenshots and icons may be used in editorial coverage of NVMe Monitor. Drive identification was anonymized in the SMART screenshot.
+Screenshots and icons may be used in editorial coverage of NVMe Monitor. The screenshots use sample readings.

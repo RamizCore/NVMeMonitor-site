@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/zh-hant/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor 顯示已連接的外接 SSD、綜合溫度、各感測器讀數及 SMART 資料">
+  <meta property="og:image:alt" content="NVMe Monitor 彈出式面板：一部溫度偏高的磁碟機、它的溫度和過去 1 小時的圖表、一段簡短摘要，以及溫度詳細資訊、健康詳細資訊、錯誤記錄與自我測試幾列">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
-  <header class="bar masthead">
-    <a class="brand" href="/zh-hant/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>選單</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="主導覽"><a href="/zh-hant/" class="desktop-link">總覽</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/" aria-current="page" class="desktop-link">隱私權</a><a href="/zh-hant/press/" class="desktop-link">媒體資料包</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/zh-hant/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>選單</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="主導覽"><a href="/zh-hant/">總覽</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/" aria-current="page">隱私權</a><a href="/zh-hant/press/">媒體資料包</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">語言</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">依系統設定</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">淺色</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">深色</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>隱私權政策</h1>
       <p>發行者：Ramiz Kichibekov</p><p>簡而言之：NVMe Monitor 沒有網路存取權限。App 不使用分析、廣告或帳號，也不會在磁碟上保留讀數的歷史紀錄。序號絕不會被儲存或顯示。</p>
       <h2>磁碟機資訊</h2><p>App 會讀取型號、連接類型、容量和 macOS 目前的磁碟識別碼等裝置資訊，以及 SMART 溫度、警示、使用量計數、錯誤記錄和自我測試結果。App 不會開啟磁碟機上的檔案。App 讀取磁碟機的溫度臨界值時，macOS 會一併傳回該磁碟機的序號。App 會立即清除序號，絕不儲存或顯示序號。圖表所用的最近一小時溫度只保存在記憶體中，結束 App 後即消失。</p>
@@ -84,11 +86,15 @@
       <p>如果你有隱私權問題，或想要求刪除透過電子郵件分享的資訊，請聯絡我們。 <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/zh-hant/">NVMe Monitor</a><p>在 Mac 本機執行，無需帳號。</p></div>
-    <div><p>在捷徑中「取得磁碟機溫度」</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="頁尾"><a href="/zh-hant/">總覽</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/" aria-current="page">隱私權</a><a href="/zh-hant/press/">媒體資料包</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/zh-hant/">NVMe Monitor</a><p>在 Mac 本機執行，無需帳號。</p></div>
+        <nav aria-label="頁尾"><a href="/zh-hant/">總覽</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/" aria-current="page">隱私權</a><a href="/zh-hant/press/">媒體資料包</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>在捷徑中「取得磁碟機溫度」</p></div>
+    </div>
   </footer>
 </body>
 </html>

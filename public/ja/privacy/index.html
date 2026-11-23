@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/ja/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitorに、接続中の外付けSSDの総合温度、各センサーの温度、SMART情報が表示されています">
+  <meta property="og:image:alt" content="NVMe Monitorのポップオーバー。温度が上がっているドライブ、過去1時間のグラフ付きの温度、短い概要、「温度の詳細」「状態の詳細」「エラーログとセルフテスト」の行が表示されています">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
-  <header class="bar masthead">
-    <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>メニュー</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="メインナビゲーション"><a href="/ja/" class="desktop-link">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/" aria-current="page" class="desktop-link">プライバシー</a><a href="/ja/press/" class="desktop-link">プレスキット</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>メニュー</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="メインナビゲーション"><a href="/ja/">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/" aria-current="page">プライバシー</a><a href="/ja/press/">プレスキット</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">言語</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">システム</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">ライト</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">ダーク</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>プライバシーポリシー</h1>
       <p>提供者：Ramiz Kichibekov</p><p>要点をまとめると、NVMe Monitorにはネットワークへのアクセス権がありません。分析、広告、アカウントは使用しません。測定値の履歴をディスクに保存することはありません。シリアル番号を保存または表示することは一切ありません。</p>
       <h2>ドライブの情報</h2><p>アプリは、モデル、接続方式、容量、現在のmacOSのディスク識別子といった機器情報に加え、SMARTの温度、警告、使用状況のカウンター、エラーログ、セルフテストの結果を読み取ります。ドライブ上のファイルは開きません。アプリがドライブの温度しきい値を読み取る際、macOSはそのドライブのシリアル番号もあわせて返します。アプリはシリアル番号を直ちに消去し、保存または表示することは一切ありません。グラフ用の直近1時間の温度はメモリ上にのみ保持され、アプリを終了すると消去されます。</p>
@@ -84,11 +86,15 @@
       <p>プライバシーに関する質問や、メールで共有した情報の削除依頼はお問い合わせください。 <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/ja/">NVMe Monitor</a><p>Mac上で動作します。アカウントは不要です。</p></div>
-    <div><p>ショートカットで「ドライブの温度を取得」</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="フッター"><a href="/ja/">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/" aria-current="page">プライバシー</a><a href="/ja/press/">プレスキット</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/ja/">NVMe Monitor</a><p>Mac上で動作します。アカウントは不要です。</p></div>
+        <nav aria-label="フッター"><a href="/ja/">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/" aria-current="page">プライバシー</a><a href="/ja/press/">プレスキット</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>ショートカットで「ドライブの温度を取得」</p></div>
+    </div>
   </footer>
 </body>
 </html>

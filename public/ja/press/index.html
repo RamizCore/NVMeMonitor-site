@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/press/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/press/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/ja/press/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitorに、接続中の外付けSSDの総合温度、各センサーの温度、SMART情報が表示されています">
+  <meta property="og:image:alt" content="NVMe Monitorのポップオーバー。温度が上がっているドライブ、過去1時間のグラフ付きの温度、短い概要、「温度の詳細」「状態の詳細」「エラーログとセルフテスト」の行が表示されています">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
-  <header class="bar masthead">
-    <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>メニュー</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="メインナビゲーション"><a href="/ja/" class="desktop-link">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/" class="desktop-link">プライバシー</a><a href="/ja/press/" aria-current="page" class="desktop-link">プレスキット</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>メニュー</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="メインナビゲーション"><a href="/ja/">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/">プライバシー</a><a href="/ja/press/" aria-current="page">プレスキット</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">言語</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,31 +64,38 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">システム</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">ライト</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">ダーク</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <article class="press">
-      <h1>プレスキット</h1><p class="lede">外付けSSDの温度とSMART情報を、Macのメニューバーから確認できます。</p>
-      <p><a class="button" href="/press/nvme-monitor-press-kit.zip" download>プレスキットをダウンロード（ZIP）</a></p>
-      <h2>製品概要</h2>
-      <dl class="press-facts"><dt>開発者</dt><dd>Ramiz Kichibekov</dd><dt>プラットフォーム</dt><dd>macOS 27以降。</dd><dt>バージョン</dt><dd>1.0、Mac App Storeでの配信準備中</dd><dt>言語</dt><dd>インターフェイスは17言語に対応</dd><dt>互換性</dt><dd>対応ケースを通じてネイティブのNVMeとしてアクセスできる外付けNVMe SSD</dd><dt>プライバシー</dt><dd>監視はMac上で行われます。アカウントは不要です。</dd></dl>
-      <p><a href="/press/nvme-monitor-fact-sheet.txt" download>製品概要をダウンロード（TXT、英語）</a></p>
-      <h2>NVMe Monitorについて</h2><p>メニューバーには選択したドライブの温度が表示されます。パネルを開くと、対応する各ドライブの温度や、消耗度、予備領域の残量、読み書きしたデータ量、メディアエラーなどのSMART情報を確認できます。通知用の温度しきい値を設定したり、「ショートカット」でドライブの温度を取得したりできます。</p>
-      <h2>スクリーンショット</h2><p>画像を選ぶと元のPNGが開きます。SMART画面は、ドライブを特定できる情報を匿名化した実測値です。</p>
-      <ul class="press-gallery"><li><a href="/press/nvme-monitor-smart.png"><img src="/press/nvme-monitor-smart.webp" width="472" height="560" loading="lazy" alt="ポップオーバーに表示された外付けNVMe SSDの温度とSMART情報"></a><p>ポップオーバーに表示された外付けNVMe SSDの温度とSMART情報</p></li><li><a href="/press/nvme-monitor-settings.png"><img src="/press/nvme-monitor-settings.webp" width="640" height="417" loading="lazy" alt="メニューバーに表示するドライブ、更新間隔、温度の単位の設定"></a><p>メニューバーに表示するドライブ、更新間隔、温度の単位の設定</p></li><li><a href="/press/nvme-monitor-alerts.png"><img src="/press/nvme-monitor-alerts.webp" width="640" height="417" loading="lazy" alt="温度とSMARTの通知設定"></a><p>温度とSMARTの通知設定</p></li></ul>
-      <h2>アプリアイコン</h2>
-      <p><img src="/press/nvme-monitor-icon.png" alt="アプリアイコン" width="112" height="112" loading="lazy"></p>
-      <p><a href="/press/nvme-monitor-icon.png" download>PNGをダウンロード</a> · <a href="/press/nvme-monitor-icon.icns" download>ICNSをダウンロード</a></p>
-      <h2>お問い合わせ</h2>
-      <p><a href="mailto:support@nvmemonitor.app?subject=NVMe%20Monitor%20press">support@nvmemonitor.app</a></p>
-      <p class="muted">プレス素材はNVMe Monitorの報道や記事制作にご利用いただけます。</p>
+      <header class="page-header">
+        <h1>プレスキット</h1><p class="lede">NVMe Monitorは、外付けSSDの温度、熱による速度低下、SMART情報をMacのメニューバーに表示します。</p>
+        <p><a class="button" href="/press/nvme-monitor-press-kit.zip" download>プレスキットをダウンロード（ZIP）</a></p>
+      </header>
+      <section><h2>製品概要</h2>
+      <dl class="fact-rows"><div><dt>開発者</dt><dd>Ramiz Kichibekov</dd></div><div><dt>プラットフォーム</dt><dd>macOS 27以降。</dd></div><div><dt>バージョン</dt><dd>1.1.0、Mac App Storeでの配信準備中</dd></div><div><dt>言語</dt><dd>インターフェイスは17言語に対応</dd></div><div><dt>互換性</dt><dd>対応ケースを通じてネイティブのNVMeとしてアクセスできる外付けNVMe SSD</dd></div><div><dt>プライバシー</dt><dd>監視はMac上で行われます。ネットワークなし、分析なし、アカウントなし。</dd></div></dl>
+      <p><a class="text-link" href="/press/nvme-monitor-fact-sheet.txt" download>製品概要をダウンロード（TXT、英語）</a></p></section>
+      <section><h2>NVMe Monitorについて</h2><p>メニューバーには選択したドライブの温度が表示されます。パネルを開くと、報告されるすべてのセンサー、熱による速度低下、ドライブ自身の制限温度、わかりやすい言葉で示されたSMART情報を確認できます。消耗度、予備領域の残量、読み書きしたデータ量、エラーログ、セルフテストの結果も含まれます。通知用のしきい値を設定したり、ウィジェットを追加したり、「ショートカット」でドライブの温度を読み取ったりできます。測定値はMacにとどまります。</p></section>
+      <section><h2>スクリーンショット</h2><p>画像を選ぶと元のPNGが開きます。スクリーンショットにはサンプルの測定値を使用しています。</p>
+      <ul class="press-gallery"><li class="shot-smart"><a class="stage" href="/press/nvme-monitor-smart.png"><img src="/press/nvme-monitor-smart.webp" width="420" height="665" loading="lazy" lang="en" alt="ポップオーバーに表示された状態、温度、概要"></a><p>ポップオーバーに表示された状態、温度、概要</p></li><li class="shot-settings"><a class="stage" href="/press/nvme-monitor-settings.png"><img src="/press/nvme-monitor-settings.webp" width="890" height="460" loading="lazy" lang="en" alt="メニューバーに表示するドライブ、更新間隔、温度の単位の設定"></a><p>メニューバーに表示するドライブ、更新間隔、温度の単位の設定</p></li><li class="shot-alerts"><a class="stage" href="/press/nvme-monitor-alerts.png"><img src="/press/nvme-monitor-alerts.webp" width="890" height="760" loading="lazy" lang="en" alt="温度とSMARTの通知設定"></a><p>温度とSMARTの通知設定</p></li></ul></section>
+      <section><h2>アプリアイコン</h2>
+      <p><img class="press-icon" src="/press/nvme-monitor-icon.png" alt="アプリアイコン" width="112" height="112" loading="lazy"></p>
+      <p class="downloads"><a class="text-link" href="/press/nvme-monitor-icon.png" download>PNGをダウンロード</a> <a class="text-link" href="/press/nvme-monitor-icon.icns" download>ICNSをダウンロード</a></p></section>
+      <section><h2>お問い合わせ</h2>
+      <p><a class="text-link" href="mailto:support@nvmemonitor.app?subject=NVMe%20Monitor%20press">support@nvmemonitor.app</a></p>
+      <p class="muted">プレス素材はNVMe Monitorの報道や記事制作にご利用いただけます。</p></section>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/ja/">NVMe Monitor</a><p>Mac上で動作します。アカウントは不要です。</p></div>
-    <div><p>ショートカットで「ドライブの温度を取得」</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="フッター"><a href="/ja/">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/">プライバシー</a><a href="/ja/press/" aria-current="page">プレスキット</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/ja/">NVMe Monitor</a><p>Mac上で動作します。アカウントは不要です。</p></div>
+        <nav aria-label="フッター"><a href="/ja/">概要</a><a href="/ja/support/">サポート</a><a href="/ja/privacy/">プライバシー</a><a href="/ja/press/" aria-current="page">プレスキット</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>ショートカットで「ドライブの温度を取得」</p></div>
+    </div>
   </footer>
 </body>
 </html>

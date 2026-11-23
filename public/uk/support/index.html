@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/support/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/support/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/uk/support/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor показує під’єднаний зовнішній SSD, зведену температуру, показники датчиків і дані SMART">
+  <meta property="og:image:alt" content="Спливна панель NVMe Monitor: накопичувач, що нагрівається, його температура з графіком за останню годину, короткий підсумок і рядки «Докладніше про температуру», «Докладніше про стан» та «Журнал помилок і самодіагностика»">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Перейти до вмісту</a>
-  <header class="bar masthead">
-    <a class="brand" href="/uk/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Меню</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Основна навігація"><a href="/uk/" class="desktop-link">Огляд</a><a href="/uk/support/" aria-current="page">Підтримка</a><a href="/uk/privacy/" class="desktop-link">Приватність</a><a href="/uk/press/" class="desktop-link">Прескіт</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/uk/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Меню</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Основна навігація"><a href="/uk/">Огляд</a><a href="/uk/support/" aria-current="page">Підтримка</a><a href="/uk/privacy/">Приватність</a><a href="/uk/press/">Прескіт</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Мова</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,26 +64,36 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Як у системі</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Світлий</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Темний</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <article>
-      <h1>Підтримка NVMe Monitor</h1>
-      <p>Розкажіть, що ви намагалися зробити й що сталося. Якщо це допоможе з’ясувати причину, укажіть модель Mac, версію macOS, моделі SSD і корпусу.</p>
-      <p><a class="button" href="mailto:support@nvmemonitor.app">Написати в підтримку · <bdi>support@nvmemonitor.app</bdi></a></p>
-      <h2 id="compatibility">Які накопичувачі підходять?</h2><p>Для NVMe Monitor потрібні macOS 27 або новіша та зовнішній SSD, який macOS розпізнає як NVMe. Сумісні корпуси Thunderbolt і USB4 можуть надавати прямий доступ до контролера через PCIe. Деякі корпуси приховують дані SMART, навіть якщо Finder бачить файли.</p>
-      <h2 id="missing-drive">Накопичувач або його дані SMART не відображаються</h2>
-      <ol><li>Перевірте, чи видно SSD як фізичний накопичувач у Дисковій утиліті.</li><li>Якщо корпус підтримує Thunderbolt або USB4, під’єднайте його напряму відповідним кабелем.</li><li>Натисніть «Оновити» в NVMe Monitor. Якщо ви вибрали накопичувач вручну, а потім під’єднали його знову, ще раз виберіть його в розділі «Параметри» → «Моніторинг».</li></ol>
-      <h2>Сповіщення й одиниці температури</h2><p>Увімкніть сповіщення в розділі «Параметри» → «Попередження» та дозвольте їх у macOS. У розділі «Параметри» → «Моніторинг» виберіть градуси Цельсія, Фаренгейта або системну одиницю.</p>
-      <h2>Діагностика за бажанням</h2><p>У розділі «Параметри» → «Підтримка й приватність» можна переглянути або видалити локальні звіти MetricKit. Якщо хочете надіслати звіт, увімкніть «Долучати діагностичні дані MetricKit». Укажіть адресу підтримки в чернетці листа й перевірте текст і вкладення перед надсиланням.</p>
-      <p><a href="/uk/privacy/">Читати політику конфіденційності</a></p>
+      <header class="page-header">
+        <h1>Підтримка NVMe Monitor</h1>
+        <p class="lede">Розкажіть, що ви намагалися зробити й що сталося. Якщо це допоможе з’ясувати причину, укажіть модель Mac, версію macOS, моделі SSD і корпусу.</p>
+        <p><a class="button" href="mailto:support@nvmemonitor.app">Написати в підтримку · <bdi>support@nvmemonitor.app</bdi></a></p>
+      </header>
+      <section class="topic"><h2 id="compatibility">Які накопичувачі підходять?</h2><p>Для NVMe Monitor потрібні macOS 27 або новіша та зовнішній SSD, який macOS розпізнає як NVMe. Сумісні корпуси Thunderbolt і USB4 можуть надавати прямий доступ до контролера через PCIe. Деякі корпуси приховують дані SMART, навіть якщо Finder бачить файли.</p></section>
+      <section class="topic"><h2 id="missing-drive">Накопичувач або його дані SMART не відображаються</h2>
+        <ol class="steps"><li>Перевірте, чи видно SSD як фізичний накопичувач у Дисковій утиліті.</li><li>Якщо корпус підтримує Thunderbolt або USB4, під’єднайте його напряму відповідним кабелем.</li><li>Натисніть «Оновити» в NVMe Monitor. Якщо ви вибрали накопичувач вручну, а потім під’єднали його знову, ще раз виберіть його в розділі «Параметри» → «Моніторинг».</li></ol></section>
+      <section class="topic"><h2>Сповіщення, зосередження й одиниці температури</h2><p>Увімкніть сповіщення в розділі «Параметри» → «Попередження» та дозвольте їх у macOS. У розділі «Параметри» → «Моніторинг» виберіть градуси Цельсія, Фаренгейта або системну одиницю.</p><p>Критичні попередження про стан можуть доставлятися як термінові. Щоб вимкнути попередження про температуру на час зосередження, додайте фільтр NVMe Monitor до цього режиму зосередження в Системних параметрах.</p></section>
+      <section class="topic"><h2>Віджет або елемент керування показує старий показник</h2><p>Віджети й елементи Центру керування показують останній показник, зчитаний програмою. Не закривайте NVMe Monitor у смузі меню, а потім натисніть «Оновити», щоб оновити їх.</p></section>
+      <section class="topic"><h2>Підсумок виглядає базовим</h2><p>Підсумок пишеться за допомогою Apple Intelligence, якщо вона доступна на вашому Mac і вашою мовою та ввімкнена. В інших випадках NVMe Monitor показує базовий підсумок. Усе інше працює так само.</p></section>
+      <section class="topic"><h2>Журнал помилок і самодіагностика</h2><p>NVMe Monitor лише зчитує те, що записав накопичувач. Програма не може запустити самодіагностику, очистити журнал чи внести зміни до накопичувача.</p></section>
+      <section class="topic"><h2>Діагностика за бажанням</h2><p>У розділі «Параметри» → «Підтримка й приватність» можна переглянути або видалити локальні звіти MetricKit. Якщо хочете надіслати звіт, увімкніть «Долучати діагностичні дані MetricKit». Укажіть адресу підтримки в чернетці листа й перевірте текст і вкладення перед надсиланням.</p></section>
+      <p><a class="text-link" href="/uk/privacy/">Читати політику конфіденційності</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/uk/">NVMe Monitor</a><p>Працює локально на Mac. Обліковий запис не потрібен.</p></div>
-    <div><p>Дія «Отримати температуру накопичувача» в «Командах»</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Нижня частина сторінки"><a href="/uk/">Огляд</a><a href="/uk/support/" aria-current="page">Підтримка</a><a href="/uk/privacy/">Приватність</a><a href="/uk/press/">Прескіт</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/uk/">NVMe Monitor</a><p>Працює локально на Mac. Обліковий запис не потрібен.</p></div>
+        <nav aria-label="Нижня частина сторінки"><a href="/uk/">Огляд</a><a href="/uk/support/" aria-current="page">Підтримка</a><a href="/uk/privacy/">Приватність</a><a href="/uk/press/">Прескіт</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Дія «Отримати температуру накопичувача» в «Командах»</p></div>
+    </div>
   </footer>
 </body>
 </html>

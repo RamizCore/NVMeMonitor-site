@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/support/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/support/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/it/support/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor mostra un SSD esterno collegato con temperatura composita, temperature dei sensori e dati SMART">
+  <meta property="og:image:alt" content="Il pannello di NVMe Monitor: un’unità che si sta scaldando, la sua temperatura con il grafico dell’ultima ora, un breve riepilogo e le righe per i dettagli sulla temperatura, i dettagli sullo stato e il registro errori e gli autotest">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Vai al contenuto</a>
-  <header class="bar masthead">
-    <a class="brand" href="/it/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Navigazione principale"><a href="/it/" class="desktop-link">Panoramica</a><a href="/it/support/" aria-current="page">Supporto</a><a href="/it/privacy/" class="desktop-link">Privacy</a><a href="/it/press/" class="desktop-link">Kit stampa</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/it/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Navigazione principale"><a href="/it/">Panoramica</a><a href="/it/support/" aria-current="page">Supporto</a><a href="/it/privacy/">Privacy</a><a href="/it/press/">Kit stampa</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Lingua</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,26 +64,36 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Sistema</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Chiaro</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Scuro</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <article>
-      <h1>Supporto per NVMe Monitor</h1>
-      <p>Raccontaci cosa stavi cercando di fare e cosa è successo. Se pertinenti, indica il modello del Mac, la versione di macOS e i modelli di SSD e box.</p>
-      <p><a class="button" href="mailto:support@nvmemonitor.app">Scrivi al supporto · <bdi>support@nvmemonitor.app</bdi></a></p>
-      <h2 id="compatibility">Quali unità sono compatibili?</h2><p>NVMe Monitor richiede macOS 27 o successivo e un SSD esterno che macOS riconosce come dispositivo NVMe nativo. I box Thunderbolt e USB4 compatibili possono esporre il controller tramite PCIe. Alcuni box non consentono di accedere ai dati SMART anche quando il Finder riesce ad aprire i tuoi file.</p>
-      <h2 id="missing-drive">Non vedo l’unità o i suoi dati SMART</h2>
-      <ol><li>Verifica che l’SSD compaia come unità fisica in Utility Disco.</li><li>Collega direttamente il box con un cavo Thunderbolt o USB4 adatto, se il box supporta la connessione.</li><li>Scegli «Aggiorna» in NVMe Monitor. Se l’unità che avevi scelto manualmente si è ricollegata, selezionala di nuovo in Impostazioni → Monitoraggio.</li></ol>
-      <h2>Notifiche e unità di temperatura</h2><p>Attiva le notifiche in Impostazioni → Avvisi e autorizzale in macOS. In Impostazioni → Monitoraggio, scegli Celsius, Fahrenheit o l’impostazione di sistema.</p>
-      <h2>Diagnostica facoltativa</h2><p>In Impostazioni → Supporto e privacy puoi visualizzare o eliminare i report MetricKit salvati in locale. Per condividerne uno, scegli «Allega la diagnostica MetricKit». Inserisci l’indirizzo del supporto nella bozza e controlla il messaggio e l’allegato prima di inviarlo.</p>
-      <p><a href="/it/privacy/">Leggi l’informativa sulla privacy</a></p>
+      <header class="page-header">
+        <h1>Supporto per NVMe Monitor</h1>
+        <p class="lede">Raccontaci cosa stavi cercando di fare e cosa è successo. Se pertinenti, indica il modello del Mac, la versione di macOS e i modelli di SSD e box.</p>
+        <p><a class="button" href="mailto:support@nvmemonitor.app">Scrivi al supporto · <bdi>support@nvmemonitor.app</bdi></a></p>
+      </header>
+      <section class="topic"><h2 id="compatibility">Quali unità sono compatibili?</h2><p>NVMe Monitor richiede macOS 27 o successivo e un SSD esterno che macOS riconosce come dispositivo NVMe nativo. I box Thunderbolt e USB4 compatibili possono esporre il controller tramite PCIe. Alcuni box non consentono di accedere ai dati SMART anche quando il Finder riesce ad aprire i tuoi file.</p></section>
+      <section class="topic"><h2 id="missing-drive">Non vedo l’unità o i suoi dati SMART</h2>
+        <ol class="steps"><li>Verifica che l’SSD compaia come unità fisica in Utility Disco.</li><li>Collega direttamente il box con un cavo Thunderbolt o USB4 adatto, se il box supporta la connessione.</li><li>Scegli «Aggiorna» in NVMe Monitor. Se l’unità che avevi scelto manualmente si è ricollegata, selezionala di nuovo in Impostazioni → Monitoraggio.</li></ol></section>
+      <section class="topic"><h2>Notifiche, Full immersion e unità di temperatura</h2><p>Attiva le notifiche in Impostazioni → Avvisi e autorizzale in macOS. In Impostazioni → Monitoraggio, scegli Celsius, Fahrenheit o l’impostazione di sistema.</p><p>Gli avvisi critici sullo stato possono essere inviati come notifiche urgenti. Per silenziare gli avvisi di temperatura durante una Full immersion, aggiungi il filtro di NVMe Monitor a quella Full immersion in Impostazioni di Sistema.</p></section>
+      <section class="topic"><h2>Un widget o un controllo mostra una lettura vecchia</h2><p>I widget e i controlli del Centro di Controllo mostrano l’ultima lettura effettuata dall’app. Lascia NVMe Monitor in esecuzione nella barra dei menu, poi scegli «Aggiorna» per aggiornarli.</p></section>
+      <section class="topic"><h2>Il riepilogo sembra di base</h2><p>Il riepilogo viene scritto con Apple Intelligence quando è disponibile sul tuo Mac e nella tua lingua, ed è attivata. In caso contrario, NVMe Monitor mostra un riepilogo di base. Tutto il resto funziona allo stesso modo.</p></section>
+      <section class="topic"><h2>Registro errori e autotest</h2><p>NVMe Monitor legge soltanto ciò che l’unità ha registrato. Non può avviare un autotest, cancellare il registro né modificare l’unità.</p></section>
+      <section class="topic"><h2>Diagnostica facoltativa</h2><p>In Impostazioni → Supporto e privacy puoi visualizzare o eliminare i report MetricKit salvati in locale. Per condividerne uno, scegli «Allega la diagnostica MetricKit». Inserisci l’indirizzo del supporto nella bozza e controlla il messaggio e l’allegato prima di inviarlo.</p></section>
+      <p><a class="text-link" href="/it/privacy/">Leggi l’informativa sulla privacy</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/it/">NVMe Monitor</a><p>Funziona in locale sul Mac, senza bisogno di un account.</p></div>
-    <div><p>Ottieni la temperatura dell’unità in Comandi Rapidi</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Piè di pagina"><a href="/it/">Panoramica</a><a href="/it/support/" aria-current="page">Supporto</a><a href="/it/privacy/">Privacy</a><a href="/it/press/">Kit stampa</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/it/">NVMe Monitor</a><p>Funziona in locale sul Mac, senza bisogno di un account.</p></div>
+        <nav aria-label="Piè di pagina"><a href="/it/">Panoramica</a><a href="/it/support/" aria-current="page">Supporto</a><a href="/it/privacy/">Privacy</a><a href="/it/press/">Kit stampa</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Ottieni la temperatura dell’unità in Comandi Rapidi</p></div>
+    </div>
   </footer>
 </body>
 </html>

@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/fr/">
@@ -36,18 +36,19 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor affiche un SSD externe connecté, sa température composite, les relevés de ses capteurs et ses données SMART">
+  <meta property="og:image:alt" content="Le panneau de NVMe Monitor : un disque dont la température est en hausse, sa température avec un graphique de la dernière heure, un court résumé et des lignes pour les détails de la température, les détails de l’état, et le journal d’erreurs et les autotests">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NVMe Monitor","url":"https://nvmemonitor.app/fr/","inLanguage":"fr","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 27+","description":"Consultez la température et l’état SMART de vos SSD NVMe externes dans la barre des menus du Mac. Surveillez les disques compatibles, réglez les alertes locales et relevez la température dans Raccourcis.","image":"https://nvmemonitor.app/assets/social.jpg"}</script>
 </head>
 <body class="page-home">
   <a class="skip" href="#main">Aller au contenu</a>
-  <header class="bar masthead">
-    <a class="brand" href="/fr/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Navigation principale"><a class="desktop-link" href="#compatibility">Compatibilité</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/" class="desktop-link">Confidentialité</a><a href="/fr/press/" class="desktop-link">Dossier de presse</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/fr/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Navigation principale"><a href="#compatibility">Compatibilité</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/">Confidentialité</a><a href="/fr/press/">Dossier de presse</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Langue</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -64,55 +65,97 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">Système</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Clair</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Sombre</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1><span>Gardez un œil</span> <span>sur la température de votre SSD.</span></h1>
-        <p class="intro">Consultez la température et l’état SMART de vos disques NVMe externes, directement dans la barre des menus du Mac.</p>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>Sachez quand votre SSD chauffe.</h1>
+        <p class="intro">Température, ralentissements dus à la chaleur et état SMART de vos disques NVMe externes, directement dans la barre des menus du Mac.</p>
         <div class="hero-actions">
           <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
           <a class="button" href="#compatibility">Vérifier la compatibilité</a>
         </div>
-        <p class="hero-requirement">macOS 27 ou version ultérieure.</p>
+        <p class="hero-requirement">macOS 27 ou version ultérieure. Fonctionne localement sur votre Mac, sans compte.</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">Aperçu de l’app</span>
-          <div class="control control-temperature-unit" hidden>
-        <span class="control-caption" id="temperature-unit-label">Unité de température</span>
-        <details class="dropdown" id="temperature-unit">
-          <summary class="dropdown-trigger" aria-labelledby="temperature-unit-label temperature-unit-value">
-            <span id="temperature-unit-value" class="dropdown-value">Celsius (°C)</span><span class="glyph glyph-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="celsius" aria-pressed="true">Celsius (°C)</button></li><li><button type="button" dir="auto" data-value="fahrenheit" aria-pressed="false">Fahrenheit (°F)</button></li></ul>
-        </details>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art"><picture id="hero-preview" data-base="/assets/app/fr/hero"><source srcset="/assets/app/fr/hero-dark-c.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/hero-light-c.webp" width="420" height="701" fetchpriority="high" decoding="async" alt="Le panneau de NVMe Monitor : un disque dont la température est en hausse, sa température avec un graphique de la dernière heure, un court résumé et des lignes pour les détails de la température, les détails de l’état, et le journal d’erreurs et les autotests"></picture></div></div>
+        <figcaption class="stage-caption">
+          <span>Exemple de relevé SMART / NVMe externe de 2 To</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="Unité de température" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="Celsius">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="Fahrenheit">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="temperature">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Température</p><h2 id="temperature">Voyez si la chaleur a ralenti votre disque.</h2><p class="lead">Pas un simple chiffre. Tous les capteurs signalés par le disque, et les effets de la chaleur.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Température composite et tous les capteurs signalés</h3><p>La température composite et chaque capteur signalé par le disque, avec l’indication du plus chaud.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Les ralentissements, comptés</h3><p>Le nombre de fois où le disque a ralenti pour refroidir, et pendant combien de temps.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Votre alerte à côté des limites propres au disque</h3><p>Comparez votre alerte à la limite d’alerte et à la limite critique que le disque signale lui-même, et voyez le temps passé au-dessus.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>La dernière heure sous forme de graphique</h3><p>Conservé en mémoire uniquement. Rien n’est écrit sur le disque.</p></div></li></ul>
       </div>
+      <div class="stage stage-temperature"><picture><source srcset="/assets/app/fr/temperature-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/temperature-light.webp" width="384" height="706" loading="lazy" decoding="async" alt="Détails de la température dans le panneau : votre alerte et les limites du disque, tous les capteurs, le nombre de ralentissements et le temps passé au-dessus des limites du disque"></picture></div>
+    </section>
+    <section class="feature-row" aria-labelledby="health">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">État SMART</p><h2 id="health">L’état du disque en termes simples.</h2><p class="lead">Ce que le disque signale sur lui-même, sans indicateurs hexadécimaux.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Les alertes critiques, expliquées</h3><p>Réserve faible, mode lecture seule, fiabilité dégradée : chaque alerte est expliquée en toutes lettres.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Réserve, usure et compteurs</h3><p>Réserve disponible, endurance consommée, durée sous tension, arrêts non sécurisés, données lues et écrites.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Journal d’erreurs et résultats des autotests</h3><p>L’application affiche ce que le disque a enregistré. Elle ne lance jamais d’autotest, de formatage ni d’effacement sécurisé (sanitize).</p></div></li></ul>
+      </div>
+      <div class="stage stage-health"><picture><source srcset="/assets/app/fr/health-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/health-light.webp" width="384" height="721" loading="lazy" decoding="async" alt="Détails de l’état dans le panneau : ce que le disque signale, la réserve disponible, l’endurance consommée et les compteurs d’utilisation"></picture></div>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="alerts">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Alertes</p><h2 id="alerts">Des alertes qui respectent votre attention.</h2><p class="lead">Définissez une température d’alerte, ou utilisez celle que le disque recommande.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Des actions dans la notification</h3><p>Ouvrez NVMe Monitor ou désactivez les alertes de ce disque pendant une heure, directement depuis la notification.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Regroupées par disque</h3><p>Chaque disque a son propre groupe dans le Centre de notifications.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Filtre de mode de concentration</h3><p>Désactivez les alertes de température pendant un mode de concentration et conservez les alertes critiques d’état.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Notifications urgentes pour les alertes critiques d’état</h3><p>Les alertes critiques d’état peuvent s’afficher pendant un mode de concentration. Les alertes de température jamais.</p></div></li></ul>
+      </div>
+      <div class="stage stage-alerts"><picture><source srcset="/assets/app/fr/alerts-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/alerts-light.webp" width="610.5" height="379.5" loading="lazy" decoding="async" alt="Réglages des notifications dans NVMe Monitor : actions, regroupement, envoi comme notifications urgentes et filtre de mode de concentration"></picture></div>
+    </section>
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          <header class="section-header"><p class="eyebrow">Résumé sur l’appareil</p><h2 id="summary">Un court résumé, rédigé sur votre Mac.</h2><p class="lead">Avec Apple Intelligence, NVMe Monitor résume l’état d’un disque en quelques phrases. Le résumé est rédigé sur votre Mac. Rien n’est envoyé où que ce soit.</p></header>
+          <p class="note">Lorsque Apple Intelligence est désactivée ou indisponible, un résumé simple s’affiche à la place.</p>
         </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="NVMe Monitor affiche un SSD externe connecté, sa température composite, les relevés de ses capteurs et ses données SMART"></div>
-          <figcaption>Exemple de relevé SMART / NVMe externe de 2 To</figcaption>
-        </figure>
+        <figure class="summary-card"><picture><source srcset="/assets/app/fr/summary-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/summary-light.webp" width="384" height="116" loading="lazy" decoding="async" alt="La carte Résumé dans le panneau, avec quelques phrases sur l’état du disque"></picture><figcaption>Affiché ici : le résumé simple.</figcaption></figure>
       </div>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">Tous vos disques connectés dans un seul menu.</h2>
-      <div class="columns"><div><span class="glyph glyph-temperature" aria-hidden="true"></span><h3>Température</h3><p>Consultez la température composite et les relevés des autres capteurs disponibles sur le disque.</p></div><div><span class="glyph glyph-smart" aria-hidden="true"></span><h3>État SMART</h3><p>Consultez au même endroit l’usure, la capacité de réserve, les heures de fonctionnement et les erreurs du support.</p></div><div><span class="glyph glyph-alerts" aria-hidden="true"></span><h3>Alertes locales</h3><p>Fixez un seuil de température et recevez une notification lorsqu’un disque signale un problème.</p></div></div>
+    <section class="across" aria-labelledby="across">
+      <header class="section-header"><p class="eyebrow">Partout dans macOS</p><h2 id="across">Là quand vous en avez besoin.</h2><p class="lead">Jetez un œil à un widget, demandez à Siri ou éjectez un disque depuis la barre des menus.</p></header>
+      <div class="stage stage-widgets" role="img" aria-label="Le widget Température du disque en petit et moyen format"><picture><source srcset="/assets/app/fr/widget-small-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/widget-small-light.webp" width="170" height="170" loading="lazy" decoding="async" alt=""></picture><picture><source srcset="/assets/app/fr/widget-medium-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/fr/widget-medium-light.webp" width="364" height="170" loading="lazy" decoding="async" alt=""></picture></div>
+      <ul class="card-grid"><li><span class="icon-tile"><span class="glyph glyph-chart" aria-hidden="true"></span></span><h3>Widgets</h3><p>Petit, moyen et grand. Les widgets affichent le dernier relevé effectué par l’application.</p></li><li><span class="icon-tile"><span class="glyph glyph-gauge" aria-hidden="true"></span></span><h3>Centre de contrôle</h3><p>Température du disque et Actualiser les disques sous forme de commandes dans le Centre de contrôle.</p></li><li><span class="icon-tile"><span class="glyph glyph-shortcuts" aria-hidden="true"></span></span><h3>Raccourcis, Siri et Spotlight</h3><p>Obtenez la température ou l’état d’un disque, listez les disques connectés ou vérifiez si l’un d’eux surchauffe.</p></li><li><span class="icon-tile"><span class="glyph glyph-eject" aria-hidden="true"></span></span><h3>Éjection depuis la barre des menus</h3><p>Éjectez un disque sans ouvrir le Finder. L’application demande d’abord confirmation lorsque le disque est chaud ou vient d’être utilisé.</p></li><li><span class="icon-tile"><span class="glyph glyph-info" aria-hidden="true"></span></span><h3>17 langues</h3><p>Entièrement localisée, y compris en arabe, écrit de droite à gauche.</p></li><li><span class="icon-tile"><span class="glyph glyph-bolt" aria-hidden="true"></span></span><h3>Mode économie d’énergie</h3><p>En mode économie d’énergie, les disques sont lus au maximum une fois par minute.</p></li></ul>
+    </section>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        <header class="section-header"><p class="eyebrow">Confidentialité</p><h2 id="privacy">Vos relevés restent sur votre Mac.</h2><p class="lead">Aucun accès au réseau, aucun compte, aucune collecte.</p></header>
+        <ul class="facts"><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Pas de réseau</h3><p>L’application n’établit aucune connexion réseau.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Pas d’outils d’analyse</h3><p>Ni suivi, ni publicité, ni compte.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Pas d’historique sur le disque</h3><p>Le graphique de la dernière heure reste en mémoire. Les widgets ne reçoivent que le dernier relevé.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Pas de numéros de série</h3><p>Les numéros de série ne sont jamais enregistrés ni affichés.</p></li></ul>
+        <a class="text-link" href="/fr/privacy/">Lire la politique de confidentialité</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">Mon disque est-il compatible ?</h2></div>
-        <div class="requirements">
-          <dl><div><dt>Mac</dt><dd>macOS 27 ou version ultérieure.</dd></div><div><dt>Disque</dt><dd>SSD NVMe externe.</dd></div><div><dt>Boîtier</dt><dd>Thunderbolt ou USB4 avec accès natif à NVMe. La disponibilité des données SMART dépend du boîtier.</dd></div></dl>
-          <a href="/fr/support/#missing-drive">Pourquoi mon disque ne s’affiche-t-il pas ?</a>
-        </div>
+      <header class="section-header"><p class="eyebrow">Compatibilité</p><h2 id="compatibility-title">Mon disque est-il compatible ?</h2></header>
+      <div class="requirements">
+        <dl class="fact-rows"><div><dt>Mac</dt><dd>macOS 27 ou version ultérieure.</dd></div><div><dt>Disque</dt><dd>SSD NVMe externe.</dd></div><div><dt>Boîtier</dt><dd>Thunderbolt ou USB4 avec accès natif à NVMe. La disponibilité des données SMART dépend du boîtier.</dd></div></dl>
+        <a class="text-link" href="/fr/support/#missing-drive">Pourquoi mon disque ne s’affiche-t-il pas ?</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">Gardez un œil sur chaque disque externe.</h2>
+        <p class="lead">Un seul élément dans la barre des menus. Tous vos disques NVMe externes.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+        <p class="note">macOS 27 ou version ultérieure. Fonctionne localement sur votre Mac, sans compte.</p>
       </div>
     </section>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/fr/">NVMe Monitor</a></div>
-    <nav aria-label="Pied de page"><a href="/fr/" aria-current="page">Présentation</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/">Confidentialité</a><a href="/fr/press/">Dossier de presse</a></nav>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/fr/">NVMe Monitor</a><p>Fonctionne localement sur votre Mac, sans compte.</p></div>
+        <nav aria-label="Pied de page"><a href="/fr/" aria-current="page">Présentation</a><a href="/fr/support/">Assistance</a><a href="/fr/privacy/">Confidentialité</a><a href="/fr/press/">Dossier de presse</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Obtenir la température du disque dans Raccourcis</p></div>
+    </div>
   </footer>
 </body>
 </html>

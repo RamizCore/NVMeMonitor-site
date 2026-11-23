@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/de/">
@@ -36,18 +36,19 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor zeigt eine angeschlossene externe SSD mit Gesamttemperatur, zusätzlichen Sensortemperaturen und SMART-Daten">
+  <meta property="og:image:alt" content="Das Popover von NVMe Monitor: ein Laufwerk, das warm wird, seine Temperatur mit einem Diagramm der letzten Stunde, eine kurze Zusammenfassung und Zeilen für Temperaturdetails, Zustandsdetails sowie Fehlerprotokoll und Selbsttests">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NVMe Monitor","url":"https://nvmemonitor.app/de/","inLanguage":"de","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 27+","description":"Temperatur und SMART-Status deiner externen NVMe-SSDs direkt in der Mac-Menüleiste. Überwache kompatible Laufwerke, richte lokale Warnungen ein und rufe die Temperatur mit Kurzbefehle ab.","image":"https://nvmemonitor.app/assets/social.jpg"}</script>
 </head>
 <body class="page-home">
   <a class="skip" href="#main">Zum Inhalt springen</a>
-  <header class="bar masthead">
-    <a class="brand" href="/de/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menü</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Hauptnavigation"><a class="desktop-link" href="#compatibility">Kompatibilität</a><a href="/de/support/">Support</a><a href="/de/privacy/" class="desktop-link">Datenschutz</a><a href="/de/press/" class="desktop-link">Pressemappe</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/de/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menü</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Hauptnavigation"><a href="#compatibility">Kompatibilität</a><a href="/de/support/">Support</a><a href="/de/privacy/">Datenschutz</a><a href="/de/press/">Pressemappe</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Sprache</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -64,55 +65,97 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">System</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Hell</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Dunkel</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1><span>Wie warm wird</span> <span>deine SSD?</span></h1>
-        <p class="intro">Behalte Temperatur und SMART-Status deiner externen NVMe-Laufwerke direkt in der Menüleiste deines Mac im Blick.</p>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>Erkenne, wenn deine SSD heiß wird.</h1>
+        <p class="intro">Temperatur, hitzebedingte Drosselung und SMART-Status deiner externen NVMe-Laufwerke, direkt in der Mac-Menüleiste.</p>
         <div class="hero-actions">
           <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
           <a class="button" href="#compatibility">Kompatibilität prüfen</a>
         </div>
-        <p class="hero-requirement">macOS 27 oder neuer.</p>
+        <p class="hero-requirement">macOS 27 oder neuer. Läuft lokal auf deinem Mac. Du brauchst kein Konto.</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">App-Vorschau</span>
-          <div class="control control-temperature-unit" hidden>
-        <span class="control-caption" id="temperature-unit-label">Temperatureinheit</span>
-        <details class="dropdown" id="temperature-unit">
-          <summary class="dropdown-trigger" aria-labelledby="temperature-unit-label temperature-unit-value">
-            <span id="temperature-unit-value" class="dropdown-value">Celsius (°C)</span><span class="glyph glyph-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="celsius" aria-pressed="true">Celsius (°C)</button></li><li><button type="button" dir="auto" data-value="fahrenheit" aria-pressed="false">Fahrenheit (°F)</button></li></ul>
-        </details>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art"><picture id="hero-preview" data-base="/assets/app/de/hero"><source srcset="/assets/app/de/hero-dark-c.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/hero-light-c.webp" width="420" height="723" fetchpriority="high" decoding="async" alt="Das Popover von NVMe Monitor: ein Laufwerk, das warm wird, seine Temperatur mit einem Diagramm der letzten Stunde, eine kurze Zusammenfassung und Zeilen für Temperaturdetails, Zustandsdetails sowie Fehlerprotokoll und Selbsttests"></picture></div></div>
+        <figcaption class="stage-caption">
+          <span>Beispiel für SMART-Daten / externe NVMe-SSD mit 2 TB</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="Temperatureinheit" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="Celsius">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="Fahrenheit">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="temperature">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Temperatur</p><h2 id="temperature">Sieh, ob Hitze dein Laufwerk gebremst hat.</h2><p class="lead">Nicht nur eine Zahl. Jeder Sensor, den das Laufwerk meldet, und was die Hitze bewirkt hat.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Gesamttemperatur und jeder gemeldete Sensor</h3><p>Die Gesamttemperatur und jeder Sensor, den das Laufwerk meldet. Der heißeste wird benannt.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Drosselungen, gezählt</h3><p>Wie oft sich das Laufwerk zum Abkühlen gedrosselt hat und wie lange.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Deine Warnschwelle neben den eigenen Grenzwerten des Laufwerks</h3><p>Vergleiche deine Warnschwelle mit dem Warngrenzwert und dem kritischen Grenzwert, die das Laufwerk selbst meldet, und sieh, wie lange es darüber lag.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Die letzte Stunde als Diagramm</h3><p>Nur im Arbeitsspeicher. Nichts wird auf den Datenträger geschrieben.</p></div></li></ul>
       </div>
+      <div class="stage stage-temperature"><picture><source srcset="/assets/app/de/temperature-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/temperature-light.webp" width="384" height="748" loading="lazy" decoding="async" alt="Temperaturdetails im Popover: deine Warnschwelle und die Grenzwerte des Laufwerks, alle Sensoren, die Zahl der Drosselungen und die Zeit über den Grenzwerten des Laufwerks"></picture></div>
+    </section>
+    <section class="feature-row" aria-labelledby="health">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">SMART-Status</p><h2 id="health">Der Laufwerkszustand in klaren Worten.</h2><p class="lead">Was das Laufwerk über sich selbst meldet, ohne Hex-Flags.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Kritische Warnungen, erklärt</h3><p>Wenig Reservekapazität, Schreibschutz, beeinträchtigte Zuverlässigkeit: Jede Warnung wird ausformuliert.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Reserve, Verschleiß und Zähler</h3><p>Verfügbare Reservekapazität, verbrauchte Lebensdauer, Betriebszeit, unsichere Abschaltungen, gelesene und geschriebene Daten.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Fehlerprotokoll und Ergebnisse der Selbsttests</h3><p>Die App zeigt, was das Laufwerk aufgezeichnet hat. Sie startet nie einen Selbsttest, eine Formatierung oder ein sicheres Löschen (Sanitize).</p></div></li></ul>
+      </div>
+      <div class="stage stage-health"><picture><source srcset="/assets/app/de/health-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/health-light.webp" width="384" height="757" loading="lazy" decoding="async" alt="Zustandsdetails im Popover: was das Laufwerk meldet, verfügbare Reservekapazität, verbrauchte Lebensdauer und Nutzungszähler"></picture></div>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="alerts">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Warnungen</p><h2 id="alerts">Warnungen, die deine Aufmerksamkeit respektieren.</h2><p class="lead">Lege eine Warntemperatur fest oder nutze die vom Laufwerk empfohlene.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Aktionen in der Mitteilung</h3><p>Öffne NVMe Monitor oder schalte das Laufwerk für eine Stunde stumm, direkt aus der Mitteilung.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Nach Laufwerk gruppiert</h3><p>Jedes Laufwerk erhält eine eigene Gruppe in der Mitteilungszentrale.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Fokusfilter</h3><p>Schalte Temperaturwarnungen während eines Fokus stumm und behalte kritische Zustandswarnungen.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>„Dringlich“ für kritische Zustandswarnungen</h3><p>Kritische Zustandswarnungen können auch während eines Fokus erscheinen. Temperaturwarnungen tun das nie.</p></div></li></ul>
+      </div>
+      <div class="stage stage-alerts"><picture><source srcset="/assets/app/de/alerts-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/alerts-light.webp" width="625.5" height="350.5" loading="lazy" decoding="async" alt="Mitteilungseinstellungen in NVMe Monitor: Aktionen, Gruppierung, Zustellung als „Dringlich“ und der Fokusfilter"></picture></div>
+    </section>
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          <header class="section-header"><p class="eyebrow">Zusammenfassung auf dem Gerät</p><h2 id="summary">Eine kurze Zusammenfassung, auf deinem Mac geschrieben.</h2><p class="lead">Mit Apple Intelligence fasst NVMe Monitor den Zustand eines Laufwerks in wenigen Sätzen zusammen. Der Text wird auf deinem Mac geschrieben. Nichts wird irgendwohin gesendet.</p></header>
+          <p class="note">Ist Apple Intelligence deaktiviert oder nicht verfügbar, wird stattdessen eine einfache Zusammenfassung angezeigt.</p>
         </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="NVMe Monitor zeigt eine angeschlossene externe SSD mit Gesamttemperatur, zusätzlichen Sensortemperaturen und SMART-Daten"></div>
-          <figcaption>Beispiel für SMART-Daten / externe NVMe-SSD mit 2 TB</figcaption>
-        </figure>
+        <figure class="summary-card"><picture><source srcset="/assets/app/de/summary-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/summary-light.webp" width="384" height="116" loading="lazy" decoding="async" alt="Die Karte „Zusammenfassung“ im Popover mit einigen Sätzen zum Zustand des Laufwerks"></picture><figcaption>Hier zu sehen: die einfache Zusammenfassung.</figcaption></figure>
       </div>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">Ein Menü für alle angeschlossenen Laufwerke.</h2>
-      <div class="columns"><div><span class="glyph glyph-temperature" aria-hidden="true"></span><h3>Temperatur</h3><p>Rufe die Gesamttemperatur und die Messwerte weiterer Sensoren ab, sofern dein Laufwerk sie meldet.</p></div><div><span class="glyph glyph-smart" aria-hidden="true"></span><h3>SMART-Status</h3><p>Verschleiß, Reservekapazität, Betriebsstunden und Medienfehler auf einen Blick.</p></div><div><span class="glyph glyph-alerts" aria-hidden="true"></span><h3>Lokale Warnungen</h3><p>Lege einen Temperaturgrenzwert fest und lass dich benachrichtigen, wenn ein Laufwerk eine Warnung meldet.</p></div></div>
+    <section class="across" aria-labelledby="across">
+      <header class="section-header"><p class="eyebrow">Überall in macOS</p><h2 id="across">Da, wenn du es brauchst.</h2><p class="lead">Wirf einen Blick auf ein Widget, frag Siri oder wirf ein Laufwerk über die Menüleiste aus.</p></header>
+      <div class="stage stage-widgets" role="img" aria-label="Das Widget „Laufwerkstemperatur“ in den Größen Klein und Mittel"><picture><source srcset="/assets/app/de/widget-small-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/widget-small-light.webp" width="170" height="170" loading="lazy" decoding="async" alt=""></picture><picture><source srcset="/assets/app/de/widget-medium-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/de/widget-medium-light.webp" width="364" height="170" loading="lazy" decoding="async" alt=""></picture></div>
+      <ul class="card-grid"><li><span class="icon-tile"><span class="glyph glyph-chart" aria-hidden="true"></span></span><h3>Widgets</h3><p>Klein, mittel und groß. Widgets zeigen den letzten Messwert, den die App erfasst hat.</p></li><li><span class="icon-tile"><span class="glyph glyph-gauge" aria-hidden="true"></span></span><h3>Kontrollzentrum</h3><p>„Laufwerkstemperatur“ und „Laufwerke aktualisieren“ als Steuerelemente im Kontrollzentrum.</p></li><li><span class="icon-tile"><span class="glyph glyph-shortcuts" aria-hidden="true"></span></span><h3>Kurzbefehle, Siri und Spotlight</h3><p>Rufe Temperatur oder Zustand eines Laufwerks ab, liste angeschlossene Laufwerke auf oder prüfe, ob eines überhitzt ist.</p></li><li><span class="icon-tile"><span class="glyph glyph-eject" aria-hidden="true"></span></span><h3>Auswerfen über die Menüleiste</h3><p>Wirf ein Laufwerk aus, ohne den Finder zu öffnen. Die App fragt vorher nach, wenn das Laufwerk heiß ist oder gerade noch verwendet wurde.</p></li><li><span class="icon-tile"><span class="glyph glyph-info" aria-hidden="true"></span></span><h3>17 Sprachen</h3><p>Vollständig lokalisiert, einschließlich Arabisch mit Schreibrichtung von rechts nach links.</p></li><li><span class="icon-tile"><span class="glyph glyph-bolt" aria-hidden="true"></span></span><h3>Stromsparmodus</h3><p>Im Stromsparmodus werden Laufwerke höchstens einmal pro Minute ausgelesen.</p></li></ul>
+    </section>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        <header class="section-header"><p class="eyebrow">Datenschutz</p><h2 id="privacy">Deine Messwerte bleiben auf deinem Mac.</h2><p class="lead">Kein Netzwerkzugriff, kein Konto, keine Datenerhebung.</p></header>
+        <ul class="facts"><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Kein Netzwerk</h3><p>Die App baut keine Netzwerkverbindungen auf.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Keine Analysedienste</h3><p>Kein Tracking, keine Werbung, kein Konto.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Kein Verlauf auf dem Datenträger</h3><p>Das Diagramm der letzten Stunde bleibt im Arbeitsspeicher. Widgets erhalten nur den letzten Messwert.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>Keine Seriennummern</h3><p>Seriennummern werden nie gespeichert oder angezeigt.</p></li></ul>
+        <a class="text-link" href="/de/privacy/">Datenschutzerklärung lesen</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">Wird mein Laufwerk unterstützt?</h2></div>
-        <div class="requirements">
-          <dl><div><dt>Mac</dt><dd>macOS 27 oder neuer.</dd></div><div><dt>Laufwerk</dt><dd>Externe NVMe-SSD.</dd></div><div><dt>Gehäuse</dt><dd>Thunderbolt oder USB4 mit nativem Zugriff auf NVMe. Ob SMART-Daten verfügbar sind, hängt vom Gehäuse ab.</dd></div></dl>
-          <a href="/de/support/#missing-drive">Warum wird mein Laufwerk nicht angezeigt?</a>
-        </div>
+      <header class="section-header"><p class="eyebrow">Kompatibilität</p><h2 id="compatibility-title">Wird mein Laufwerk unterstützt?</h2></header>
+      <div class="requirements">
+        <dl class="fact-rows"><div><dt>Mac</dt><dd>macOS 27 oder neuer.</dd></div><div><dt>Laufwerk</dt><dd>Externe NVMe-SSD.</dd></div><div><dt>Gehäuse</dt><dd>Thunderbolt oder USB4 mit nativem Zugriff auf NVMe. Ob SMART-Daten verfügbar sind, hängt vom Gehäuse ab.</dd></div></dl>
+        <a class="text-link" href="/de/support/#missing-drive">Warum wird mein Laufwerk nicht angezeigt?</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">Behalte jedes externe Laufwerk im Blick.</h2>
+        <p class="lead">Ein Eintrag in der Menüleiste. Alle deine externen NVMe-Laufwerke.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+        <p class="note">macOS 27 oder neuer. Läuft lokal auf deinem Mac. Du brauchst kein Konto.</p>
       </div>
     </section>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/de/">NVMe Monitor</a></div>
-    <nav aria-label="Fußbereich"><a href="/de/" aria-current="page">Übersicht</a><a href="/de/support/">Support</a><a href="/de/privacy/">Datenschutz</a><a href="/de/press/">Pressemappe</a></nav>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/de/">NVMe Monitor</a><p>Läuft lokal auf deinem Mac. Du brauchst kein Konto.</p></div>
+        <nav aria-label="Fußbereich"><a href="/de/" aria-current="page">Übersicht</a><a href="/de/support/">Support</a><a href="/de/privacy/">Datenschutz</a><a href="/de/press/">Pressemappe</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Laufwerkstemperatur mit Kurzbefehle abrufen</p></div>
+    </div>
   </footer>
 </body>
 </html>

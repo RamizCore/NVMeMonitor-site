@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/">
@@ -36,18 +36,19 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor shows a connected external SSD, its composite and sensor temperatures, and SMART readings">
+  <meta property="og:image:alt" content="The NVMe Monitor popover: a drive running warm, its temperature with a chart of the last hour, a short summary, and rows for temperature details, health details, and the error log and self-tests">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NVMe Monitor","url":"https://nvmemonitor.app/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 27+","description":"See external NVMe SSD temperature and SMART health in your Mac menu bar. Monitor compatible drives, set local alerts, and read temperature in Shortcuts.","image":"https://nvmemonitor.app/assets/social.jpg"}</script>
 </head>
 <body class="page-home">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="bar masthead">
-    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Main navigation"><a class="desktop-link" href="#compatibility">Compatibility</a><a href="/support/">Support</a><a href="/privacy/" class="desktop-link">Privacy</a><a href="/press/" class="desktop-link">Press Kit</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Main navigation"><a href="#compatibility">Compatibility</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/press/">Press Kit</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Language</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -64,55 +65,97 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">System</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Light</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Dark</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1><span>Know how hot</span> <span>your SSD runs.</span></h1>
-        <p class="intro">See temperature and SMART health for your external NVMe drives, right in the Mac menu bar.</p>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>Know when your SSD runs hot.</h1>
+        <p class="intro">Temperature, heat slowdowns and SMART health for your external NVMe drives, right in the Mac menu bar.</p>
         <div class="hero-actions">
           <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
           <a class="button" href="#compatibility">Check compatibility</a>
         </div>
-        <p class="hero-requirement">macOS 27 or later.</p>
+        <p class="hero-requirement">macOS 27 or later. Runs locally on your Mac. No account required.</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">App preview</span>
-          <div class="control control-temperature-unit" hidden>
-        <span class="control-caption" id="temperature-unit-label">Temperature unit</span>
-        <details class="dropdown" id="temperature-unit">
-          <summary class="dropdown-trigger" aria-labelledby="temperature-unit-label temperature-unit-value">
-            <span id="temperature-unit-value" class="dropdown-value">Celsius (°C)</span><span class="glyph glyph-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="celsius" aria-pressed="true">Celsius (°C)</button></li><li><button type="button" dir="auto" data-value="fahrenheit" aria-pressed="false">Fahrenheit (°F)</button></li></ul>
-        </details>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art"><picture id="hero-preview" data-base="/assets/app/en/hero"><source srcset="/assets/app/en/hero-dark-c.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/hero-light-c.webp" width="420" height="665" fetchpriority="high" decoding="async" alt="The NVMe Monitor popover: a drive running warm, its temperature with a chart of the last hour, a short summary, and rows for temperature details, health details, and the error log and self-tests"></picture></div></div>
+        <figcaption class="stage-caption">
+          <span>Sample SMART readings</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="Temperature unit" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="Celsius">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="Fahrenheit">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="temperature">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Temperature</p><h2 id="temperature">See whether heat slowed your drive down.</h2><p class="lead">Not just one number. Every sensor the drive reports, and what the heat did.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Composite and every reported sensor</h3><p>The composite temperature plus each sensor the drive reports, with the hottest one named.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Slowdowns, counted</h3><p>How many times the drive slowed itself down to cool off, and for how long.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Your warning next to the drive’s own limits</h3><p>Compare your warning with the warning and critical temperatures the drive itself reports, and see the time spent above them.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>The last hour as a chart</h3><p>Kept in memory only. Nothing is written to disk.</p></div></li></ul>
       </div>
+      <div class="stage stage-temperature"><picture><source srcset="/assets/app/en/temperature-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/temperature-light.webp" width="384" height="662" loading="lazy" decoding="async" alt="Temperature details in the popover: your warning and the drive’s limits, every sensor, slowdown counts and the time above the drive’s limits"></picture></div>
+    </section>
+    <section class="feature-row" aria-labelledby="health">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">SMART health</p><h2 id="health">Drive health in plain words.</h2><p class="lead">What the drive reports about itself, without hex flags.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Critical warnings, explained</h3><p>Low spare space, read-only mode, reduced reliability: each warning is spelled out.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Spare, wear and counters</h3><p>Available spare, lifetime used, power-on time, unsafe shutdowns, data read and written.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Error log and self-test results</h3><p>The app shows what the drive has recorded. It never starts a self-test, a format or a sanitize.</p></div></li></ul>
+      </div>
+      <div class="stage stage-health"><picture><source srcset="/assets/app/en/health-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/health-light.webp" width="384" height="671" loading="lazy" decoding="async" alt="Health details in the popover: what the drive reports, available spare, lifetime used and usage counters"></picture></div>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="alerts">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">Alerts</p><h2 id="alerts">Alerts that respect your attention.</h2><p class="lead">Set a warning temperature, or use the one the drive recommends.</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Actions on the notification</h3><p>Open NVMe Monitor or mute that drive for an hour, right from the alert.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Grouped per drive</h3><p>Each drive gets its own group in Notification Center.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Focus filter</h3><p>Mute temperature warnings during a Focus and keep critical health alerts.</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>Time Sensitive for critical health alerts</h3><p>Critical health alerts can appear during a Focus. Temperature warnings never do.</p></div></li></ul>
+      </div>
+      <div class="stage stage-alerts"><picture><source srcset="/assets/app/en/alerts-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/alerts-light.webp" width="657.5" height="335.5" loading="lazy" decoding="async" alt="Notification settings in NVMe Monitor: actions, grouping, Time Sensitive delivery and the Focus filter"></picture></div>
+    </section>
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          <header class="section-header"><p class="eyebrow">On-device summary</p><h2 id="summary">A short summary, written on your Mac.</h2><p class="lead">With Apple Intelligence, NVMe Monitor sums up a drive’s state in a few sentences. It is written on your Mac. Nothing is sent anywhere.</p></header>
+          <p class="note">When Apple Intelligence is off or unavailable, a basic summary is shown instead.</p>
         </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="NVMe Monitor shows a connected external SSD, its composite and sensor temperatures, and SMART readings"></div>
-          <figcaption>Sample SMART readings</figcaption>
-        </figure>
+        <figure class="summary-card"><picture><source srcset="/assets/app/en/summary-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/summary-light.webp" width="384" height="98" loading="lazy" decoding="async" alt="The Summary card in the popover with a few sentences about the drive’s state"></picture><figcaption>Shown here: the basic summary.</figcaption></figure>
       </div>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">What you can monitor</h2>
-      <div class="columns"><div><span class="glyph glyph-temperature" aria-hidden="true"></span><h3>Temperature in the menu bar</h3><p>See the current reading in °C or °F while you work.</p></div><div><span class="glyph glyph-smart" aria-hidden="true"></span><h3>SMART health at a glance</h3><p>Check drive wear, media errors and sensor readings.</p></div><div><span class="glyph glyph-alerts" aria-hidden="true"></span><h3>Local alerts</h3><p>Get notified when a drive overheats or reports a critical warning.</p></div></div>
+    <section class="across" aria-labelledby="across">
+      <header class="section-header"><p class="eyebrow">Across macOS</p><h2 id="across">There when you need it.</h2><p class="lead">Glance at a widget, ask Siri, or eject a drive from the menu bar.</p></header>
+      <div class="stage stage-widgets" role="img" aria-label="The Drive Temperature widget in small and medium sizes"><picture><source srcset="/assets/app/en/widget-small-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/widget-small-light.webp" width="170" height="170" loading="lazy" decoding="async" alt=""></picture><picture><source srcset="/assets/app/en/widget-medium-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/en/widget-medium-light.webp" width="364" height="170" loading="lazy" decoding="async" alt=""></picture></div>
+      <ul class="card-grid"><li><span class="icon-tile"><span class="glyph glyph-chart" aria-hidden="true"></span></span><h3>Widgets</h3><p>Small, medium and large. Widgets show the last reading the app took.</p></li><li><span class="icon-tile"><span class="glyph glyph-gauge" aria-hidden="true"></span></span><h3>Control Center</h3><p>Drive Temperature and Refresh Drives as controls in Control Center.</p></li><li><span class="icon-tile"><span class="glyph glyph-shortcuts" aria-hidden="true"></span></span><h3>Shortcuts, Siri and Spotlight</h3><p>Get a drive’s temperature or health, list connected drives, or check whether one is overheating.</p></li><li><span class="icon-tile"><span class="glyph glyph-eject" aria-hidden="true"></span></span><h3>Eject from the menu bar</h3><p>Eject a drive without opening Finder. The app asks first when the drive is hot or was just in use.</p></li><li><span class="icon-tile"><span class="glyph glyph-info" aria-hidden="true"></span></span><h3>17 languages</h3><p>Fully localized, including right-to-left Arabic.</p></li><li><span class="icon-tile"><span class="glyph glyph-bolt" aria-hidden="true"></span></span><h3>Low Power Mode</h3><p>In Low Power Mode, drives are read at most once a minute.</p></li></ul>
+    </section>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        <header class="section-header"><p class="eyebrow">Privacy</p><h2 id="privacy">Your readings stay on your Mac.</h2><p class="lead">No network access, no account, nothing collected.</p></header>
+        <ul class="facts"><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>No network</h3><p>The app makes no network connections.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>No analytics</h3><p>No tracking, no advertising, no account.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>No history on disk</h3><p>The last-hour chart stays in memory. Widgets get the last reading only.</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>No serial numbers</h3><p>Serial numbers are never stored or shown.</p></li></ul>
+        <a class="text-link" href="/privacy/">Read the Privacy Policy</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">Will it work with my SSD?</h2></div>
-        <div class="requirements">
-          <dl><div><dt>Mac</dt><dd>macOS 27 or later.</dd></div><div><dt>Drive</dt><dd>An external NVMe SSD.</dd></div><div><dt>Connection</dt><dd>The enclosure must expose NVMe SMART data to macOS.</dd></div></dl>
-          <a href="/support/#missing-drive">Drive missing? Get help</a>
-        </div>
+      <header class="section-header"><p class="eyebrow">Compatibility</p><h2 id="compatibility-title">Will it work with my SSD?</h2></header>
+      <div class="requirements">
+        <dl class="fact-rows"><div><dt>Mac</dt><dd>macOS 27 or later.</dd></div><div><dt>Drive</dt><dd>An external NVMe SSD.</dd></div><div><dt>Connection</dt><dd>The enclosure must expose NVMe SMART data to macOS.</dd></div></dl>
+        <a class="text-link" href="/support/#missing-drive">Drive missing? Get help</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">Keep an eye on every external drive.</h2>
+        <p class="lead">One menu bar item. All your external NVMe drives.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+        <p class="note">macOS 27 or later. Runs locally on your Mac. No account required.</p>
       </div>
     </section>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/">NVMe Monitor</a></div>
-    <nav aria-label="Footer"><a href="/" aria-current="page">Overview</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/press/">Press Kit</a></nav>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/">NVMe Monitor</a><p>Runs locally on your Mac. No account required.</p></div>
+        <nav aria-label="Footer"><a href="/" aria-current="page">Overview</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/press/">Press Kit</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Get Drive Temperature in Shortcuts</p></div>
+    </div>
   </footer>
 </body>
 </html>

@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/hi/">
@@ -36,18 +36,19 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor में कनेक्ट की गई बाहरी SSD, उसका समग्र तापमान, सेंसर की रीडिंग और SMART डेटा दिख रहे हैं">
+  <meta property="og:image:alt" content="NVMe Monitor का पॉपओवर: गर्म हो रही ड्राइव, पिछले एक घंटे के चार्ट के साथ उसका तापमान, छोटा सारांश, और तापमान का विवरण, स्थिति का विवरण तथा त्रुटि लॉग और सेल्फ़-टेस्ट की पंक्तियाँ">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NVMe Monitor","url":"https://nvmemonitor.app/hi/","inLanguage":"hi","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 27+","description":"Mac के मेनू बार में बाहरी NVMe SSD का तापमान और SMART स्थिति देखें। संगत ड्राइव पर नज़र रखें, स्थानीय अलर्ट सेट करें और शॉर्टकट्स से तापमान पता करें।","image":"https://nvmemonitor.app/assets/social.jpg"}</script>
 </head>
 <body class="page-home">
   <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
-  <header class="bar masthead">
-    <a class="brand" href="/hi/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>मेनू</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="मुख्य नेविगेशन"><a class="desktop-link" href="#compatibility">संगतता</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/" class="desktop-link">गोपनीयता</a><a href="/hi/press/" class="desktop-link">प्रेस किट</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/hi/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>मेनू</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="मुख्य नेविगेशन"><a href="#compatibility">संगतता</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">भाषा</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -64,55 +65,97 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">सिस्टम के अनुसार</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">हल्की</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">गहरी</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero">
       <div class="hero-copy">
-        <h1><span>जानें, आपका SSD</span> <span>कितना गर्म होता है।</span></h1>
-        <p class="intro">बाहरी NVMe ड्राइव का तापमान और SMART स्थिति सीधे Mac के मेनू बार से देखें।</p>
+        <p class="eyebrow">NVMe Monitor 1.1</p>
+        <h1>जानें, आपका SSD कब गर्म होता है।</h1>
+        <p class="intro">बाहरी NVMe ड्राइव का तापमान, गर्मी से आया धीमापन और SMART स्थिति, सीधे Mac के मेनू बार में।</p>
         <div class="hero-actions">
           <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
           <a class="button" href="#compatibility">संगतता जाँचें</a>
         </div>
-        <p class="hero-requirement">macOS 27 या उसके बाद का संस्करण।</p>
+        <p class="hero-requirement">macOS 27 या उसके बाद का संस्करण। आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p>
       </div>
-      <div class="product-stage">
-        <div class="stage-toolbar">
-          <span class="stage-title">ऐप की झलक</span>
-          <div class="control control-temperature-unit" hidden>
-        <span class="control-caption" id="temperature-unit-label">तापमान की इकाई</span>
-        <details class="dropdown" id="temperature-unit">
-          <summary class="dropdown-trigger" aria-labelledby="temperature-unit-label temperature-unit-value">
-            <span id="temperature-unit-value" class="dropdown-value">सेल्सियस (°C)</span><span class="glyph glyph-chevron" aria-hidden="true"></span>
-          </summary>
-          <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="celsius" aria-pressed="true">सेल्सियस (°C)</button></li><li><button type="button" dir="auto" data-value="fahrenheit" aria-pressed="false">फ़ारेनहाइट (°F)</button></li></ul>
-        </details>
+      <figure class="product-stage">
+        <div class="stage stage-hero"><div class="preview-art"><picture id="hero-preview" data-base="/assets/app/hi/hero"><source srcset="/assets/app/hi/hero-dark-c.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/hero-light-c.webp" width="420" height="665" fetchpriority="high" decoding="async" alt="NVMe Monitor का पॉपओवर: गर्म हो रही ड्राइव, पिछले एक घंटे के चार्ट के साथ उसका तापमान, छोटा सारांश, और तापमान का विवरण, स्थिति का विवरण तथा त्रुटि लॉग और सेल्फ़-टेस्ट की पंक्तियाँ"></picture></div></div>
+        <figcaption class="stage-caption">
+          <span>SMART रीडिंग का उदाहरण / 2 TB की बाहरी NVMe ड्राइव</span>
+          <div class="segmented" id="temperature-unit" role="group" aria-label="तापमान की इकाई" hidden><button type="button" data-value="celsius" aria-pressed="true" aria-label="सेल्सियस">°C</button><button type="button" data-value="fahrenheit" aria-pressed="false" aria-label="फ़ारेनहाइट">°F</button></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="temperature">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">तापमान</p><h2 id="temperature">देखें कि गर्मी से आपकी ड्राइव धीमी हुई या नहीं।</h2><p class="lead">सिर्फ़ एक संख्या नहीं। ड्राइव का बताया हर सेंसर, और गर्मी का असर।</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>समग्र तापमान और ड्राइव का बताया हर सेंसर</h3><p>समग्र तापमान के साथ ड्राइव का बताया हर सेंसर, और सबसे गर्म सेंसर का नाम।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>धीमी होने की गिनती</h3><p>ठंडा होने के लिए ड्राइव कितनी बार धीमी हुई, और कितनी देर तक।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>आपकी चेतावनी, ड्राइव की अपनी सीमाओं के साथ</h3><p>अपनी चेतावनी की तुलना उन चेतावनी और गंभीर तापमानों से करें जो ड्राइव ख़ुद बताती है, और देखें कि उनसे ऊपर कितना समय बीता।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>पिछला एक घंटा, चार्ट में</h3><p>सिर्फ़ मेमोरी में रखा जाता है। डिस्क पर कुछ नहीं लिखा जाता।</p></div></li></ul>
       </div>
+      <div class="stage stage-temperature"><picture><source srcset="/assets/app/hi/temperature-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/temperature-light.webp" width="384" height="678" loading="lazy" decoding="async" alt="पॉपओवर में तापमान का विवरण: आपकी चेतावनी और ड्राइव की सीमाएँ, हर सेंसर, धीमी होने की गिनती और ड्राइव की सीमाओं से ऊपर बिताया समय"></picture></div>
+    </section>
+    <section class="feature-row" aria-labelledby="health">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">SMART स्थिति</p><h2 id="health">ड्राइव की स्थिति, सरल शब्दों में।</h2><p class="lead">ड्राइव अपने बारे में जो बताती है, हेक्स फ़्लैग के बिना।</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>गंभीर चेतावनियाँ, समझाकर</h3><p>आरक्षित क्षमता कम होना, केवल-पढ़ने वाला मोड, घटी हुई विश्वसनीयता: हर चेतावनी साफ़ शब्दों में लिखी होती है।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>आरक्षित क्षमता, घिसावट और काउंटर</h3><p>उपलब्ध आरक्षित क्षमता, इस्तेमाल हो चुका जीवनकाल, चालू रहने का समय, असुरक्षित शटडाउन, पढ़ा और लिखा गया डेटा।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>त्रुटि लॉग और सेल्फ़-टेस्ट के नतीजे</h3><p>ऐप वही दिखाता है जो ड्राइव ने दर्ज किया है। वह कभी सेल्फ़-टेस्ट, फ़ॉर्मैट या सैनिटाइज़ शुरू नहीं करता।</p></div></li></ul>
+      </div>
+      <div class="stage stage-health"><picture><source srcset="/assets/app/hi/health-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/health-light.webp" width="384" height="671" loading="lazy" decoding="async" alt="पॉपओवर में स्थिति का विवरण: ड्राइव क्या बताती है, उपलब्ध आरक्षित क्षमता, इस्तेमाल हो चुका जीवनकाल और उपयोग के काउंटर"></picture></div>
+    </section>
+    <section class="feature-row stage-first" aria-labelledby="alerts">
+      <div class="feature-copy">
+        <header class="section-header"><p class="eyebrow">अलर्ट</p><h2 id="alerts">ऐसे अलर्ट जो आपके ध्यान की क़द्र करते हैं।</h2><p class="lead">चेतावनी का तापमान ख़ुद तय करें, या वह इस्तेमाल करें जो ड्राइव सुझाती है।</p></header>
+        <ul class="points"><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>सूचना पर कार्रवाइयाँ</h3><p>सीधे अलर्ट से NVMe Monitor खोलें या उस ड्राइव को एक घंटे के लिए म्यूट करें।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>हर ड्राइव का अलग समूह</h3><p>हर ड्राइव का सूचना केंद्र में अपना समूह होता है।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>फ़ोकस फ़िल्टर</h3><p>फ़ोकस के दौरान तापमान की चेतावनियाँ म्यूट करें और गंभीर हेल्थ चेतावनियाँ जारी रखें।</p></div></li><li><span class="glyph glyph-check" aria-hidden="true"></span><div><h3>गंभीर हेल्थ चेतावनियों के लिए समय-संवेदी</h3><p>गंभीर हेल्थ चेतावनियाँ फ़ोकस के दौरान दिख सकती हैं। तापमान की चेतावनियाँ कभी नहीं।</p></div></li></ul>
+      </div>
+      <div class="stage stage-alerts"><picture><source srcset="/assets/app/hi/alerts-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/alerts-light.webp" width="657.5" height="335.5" loading="lazy" decoding="async" alt="NVMe Monitor में सूचनाओं की सेटिंग्ज़: कार्रवाइयाँ, समूह बनाना, समय-संवेदी डिलीवरी और फ़ोकस फ़िल्टर"></picture></div>
+    </section>
+    <section class="summary" aria-labelledby="summary">
+      <div class="summary-band">
+        <div class="summary-copy">
+          <header class="section-header"><p class="eyebrow">डिवाइस पर बना सारांश</p><h2 id="summary">छोटा सारांश, आपके Mac पर ही लिखा गया।</h2><p class="lead">Apple Intelligence के साथ NVMe Monitor ड्राइव की स्थिति कुछ वाक्यों में बताता है। सारांश आपके Mac पर ही लिखा जाता है। कुछ भी कहीं नहीं भेजा जाता।</p></header>
+          <p class="note">Apple Intelligence बंद या अनुपलब्ध होने पर इसकी जगह साधारण सारांश दिखता है।</p>
         </div>
-        <figure class="hero-image">
-          <div class="preview-art"><img id="smart-preview" class="popover" src="/assets/smart.webp" width="820" height="972" fetchpriority="high" alt="NVMe Monitor में कनेक्ट की गई बाहरी SSD, उसका समग्र तापमान, सेंसर की रीडिंग और SMART डेटा दिख रहे हैं"></div>
-          <figcaption>SMART रीडिंग का उदाहरण / 2 TB की बाहरी NVMe ड्राइव</figcaption>
-        </figure>
+        <figure class="summary-card"><picture><source srcset="/assets/app/hi/summary-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/summary-light.webp" width="384" height="98" loading="lazy" decoding="async" alt="पॉपओवर में “सारांश” कार्ड, जिसमें ड्राइव की स्थिति के बारे में कुछ वाक्य हैं"></picture><figcaption>यहाँ दिखाया गया है: साधारण सारांश।</figcaption></figure>
       </div>
     </section>
-    <section class="features" aria-labelledby="features">
-      <h2 id="features">जुड़ी हुई सभी ड्राइव एक ही मेनू में।</h2>
-      <div class="columns"><div><span class="glyph glyph-temperature" aria-hidden="true"></span><h3>तापमान</h3><p>ड्राइव का समग्र तापमान देखें। ड्राइव अतिरिक्त सेंसर की रीडिंग देती है, तो वे भी दिखेंगी।</p></div><div><span class="glyph glyph-smart" aria-hidden="true"></span><h3>SMART स्थिति</h3><p>घिसावट, अतिरिक्त क्षमता, चालू रहने के घंटे और स्टोरेज की त्रुटियाँ एक ही जगह देखें।</p></div><div><span class="glyph glyph-alerts" aria-hidden="true"></span><h3>स्थानीय अलर्ट</h3><p>तापमान की सीमा तय करें और ड्राइव से चेतावनी आने पर सूचना पाएँ।</p></div></div>
+    <section class="across" aria-labelledby="across">
+      <header class="section-header"><p class="eyebrow">पूरे macOS में</p><h2 id="across">जब ज़रूरत हो, तब मौजूद।</h2><p class="lead">विजेट पर नज़र डालें, Siri से पूछें, या मेनू बार से ड्राइव इजेक्ट करें।</p></header>
+      <div class="stage stage-widgets" role="img" aria-label="छोटे और मध्यम आकार में “ड्राइव का तापमान” विजेट"><picture><source srcset="/assets/app/hi/widget-small-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/widget-small-light.webp" width="170" height="170" loading="lazy" decoding="async" alt=""></picture><picture><source srcset="/assets/app/hi/widget-medium-dark.webp" media="(prefers-color-scheme: dark)" data-theme-source><img src="/assets/app/hi/widget-medium-light.webp" width="364" height="170" loading="lazy" decoding="async" alt=""></picture></div>
+      <ul class="card-grid"><li><span class="icon-tile"><span class="glyph glyph-chart" aria-hidden="true"></span></span><h3>विजेट</h3><p>छोटा, मध्यम और बड़ा। विजेट वही आख़िरी रीडिंग दिखाते हैं जो ऐप ने ली थी।</p></li><li><span class="icon-tile"><span class="glyph glyph-gauge" aria-hidden="true"></span></span><h3>कंट्रोल सेंटर</h3><p>“ड्राइव का तापमान” और “ड्राइव रीफ़्रेश करें”, कंट्रोल सेंटर में कंट्रोल के रूप में।</p></li><li><span class="icon-tile"><span class="glyph glyph-shortcuts" aria-hidden="true"></span></span><h3>शॉर्टकट्स, Siri और Spotlight</h3><p>ड्राइव का तापमान या स्थिति पाएँ, कनेक्टेड ड्राइव की सूची बनाएँ, या जाँचें कि कोई ड्राइव ज़्यादा गर्म तो नहीं।</p></li><li><span class="icon-tile"><span class="glyph glyph-eject" aria-hidden="true"></span></span><h3>मेनू बार से इजेक्ट करें</h3><p>Finder खोले बिना ड्राइव इजेक्ट करें। ड्राइव गर्म हो या अभी-अभी इस्तेमाल में रही हो, तो ऐप पहले पूछता है।</p></li><li><span class="icon-tile"><span class="glyph glyph-info" aria-hidden="true"></span></span><h3>17 भाषाएँ</h3><p>पूरी तरह स्थानीयकृत, दाएँ से बाएँ लिखी जाने वाली अरबी सहित।</p></li><li><span class="icon-tile"><span class="glyph glyph-bolt" aria-hidden="true"></span></span><h3>लो पावर मोड</h3><p>लो पावर मोड में ड्राइव ज़्यादा से ज़्यादा एक मिनट में एक बार पढ़ी जाती हैं।</p></li></ul>
+    </section>
+    <section class="privacy-band" aria-labelledby="privacy">
+      <div class="privacy-layout">
+        <header class="section-header"><p class="eyebrow">गोपनीयता</p><h2 id="privacy">आपकी रीडिंग आपके Mac पर ही रहती हैं।</h2><p class="lead">नेटवर्क की पहुँच नहीं, खाता नहीं, कुछ भी इकट्ठा नहीं किया जाता।</p></header>
+        <ul class="facts"><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>नेटवर्क नहीं</h3><p>ऐप कोई नेटवर्क कनेक्शन नहीं बनाता।</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>ऐनालिटिक्स नहीं</h3><p>न ट्रैकिंग, न विज्ञापन, न खाता।</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>डिस्क पर कोई इतिहास नहीं</h3><p>पिछले एक घंटे का चार्ट मेमोरी में रहता है। विजेट को सिर्फ़ आख़िरी रीडिंग मिलती है।</p></li><li><span class="glyph glyph-lock" aria-hidden="true"></span><h3>सीरियल नंबर नहीं</h3><p>सीरियल नंबर कभी सहेजे या दिखाए नहीं जाते।</p></li></ul>
+        <a class="text-link" href="/hi/privacy/">गोपनीयता नीति पढ़ें</a>
+      </div>
     </section>
     <section class="compatibility" id="compatibility" aria-labelledby="compatibility-title">
-      <div class="compatibility-layout">
-        <div><h2 id="compatibility-title">क्या मेरी ड्राइव संगत है?</h2></div>
-        <div class="requirements">
-          <dl><div><dt>Mac</dt><dd>macOS 27 या उसके बाद का संस्करण।</dd></div><div><dt>ड्राइव</dt><dd>बाहरी NVMe SSD।</dd></div><div><dt>एनक्लोज़र</dt><dd>ऐसा Thunderbolt या USB4 एनक्लोज़र जिससे NVMe का सीधे ऐक्सेस मिले। SMART डेटा की उपलब्धता एनक्लोज़र पर निर्भर करती है।</dd></div></dl>
-          <a href="/hi/support/#missing-drive">मेरी ड्राइव क्यों नहीं दिख रही?</a>
-        </div>
+      <header class="section-header"><p class="eyebrow">संगतता</p><h2 id="compatibility-title">क्या मेरी ड्राइव संगत है?</h2></header>
+      <div class="requirements">
+        <dl class="fact-rows"><div><dt>Mac</dt><dd>macOS 27 या उसके बाद का संस्करण।</dd></div><div><dt>ड्राइव</dt><dd>बाहरी NVMe SSD।</dd></div><div><dt>एनक्लोज़र</dt><dd>ऐसा Thunderbolt या USB4 एनक्लोज़र जिससे NVMe का सीधे ऐक्सेस मिले। SMART डेटा की उपलब्धता एनक्लोज़र पर निर्भर करती है।</dd></div></dl>
+        <a class="text-link" href="/hi/support/#missing-drive">मेरी ड्राइव क्यों नहीं दिख रही?</a>
+      </div>
+    </section>
+    <section class="download" aria-labelledby="download">
+      <div class="download-card">
+        <img src="/assets/icon.png" alt="" width="72" height="72" loading="lazy">
+        <h2 id="download">हर बाहरी ड्राइव पर नज़र रखें।</h2>
+        <p class="lead">मेनू बार में एक आइटम। आपकी सभी बाहरी NVMe ड्राइव।</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+        <p class="note">macOS 27 या उसके बाद का संस्करण। आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p>
       </div>
     </section>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/hi/">NVMe Monitor</a></div>
-    <nav aria-label="पेज का निचला हिस्सा"><a href="/hi/" aria-current="page">परिचय</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/hi/">NVMe Monitor</a><p>आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p></div>
+        <nav aria-label="पेज का निचला हिस्सा"><a href="/hi/" aria-current="page">परिचय</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>शॉर्टकट्स में “ड्राइव का तापमान पाएँ” क्रिया</p></div>
+    </div>
   </footer>
 </body>
 </html>

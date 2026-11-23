@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/support/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/support/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/support/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor shows a connected external SSD, its composite and sensor temperatures, and SMART readings">
+  <meta property="og:image:alt" content="The NVMe Monitor popover: a drive running warm, its temperature with a chart of the last hour, a short summary, and rows for temperature details, health details, and the error log and self-tests">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="bar masthead">
-    <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="Main navigation"><a href="/" class="desktop-link">Overview</a><a href="/support/" aria-current="page">Support</a><a href="/privacy/" class="desktop-link">Privacy</a><a href="/press/" class="desktop-link">Press Kit</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>Menu</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="Main navigation"><a href="/">Overview</a><a href="/support/" aria-current="page">Support</a><a href="/privacy/">Privacy</a><a href="/press/">Press Kit</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">Language</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,26 +64,36 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">System</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">Light</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">Dark</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
     <article>
-      <h1>NVMe Monitor Support</h1>
-      <p>Tell us what you were trying to do and what happened. Include your Mac model, macOS version, SSD model and enclosure model if they are relevant.</p>
-      <p><a class="button" href="mailto:support@nvmemonitor.app">Email support · <bdi>support@nvmemonitor.app</bdi></a></p>
-      <h2 id="compatibility">Which drives work?</h2><p>NVMe Monitor needs macOS 27 or later and an external SSD that macOS can see as native NVMe. Compatible Thunderbolt and USB4 enclosures can expose the controller over PCIe. Some enclosures hide SMART data even when Finder can access your files.</p>
-      <h2 id="missing-drive">My drive or its SMART data is missing</h2>
-      <ol><li>Confirm the SSD appears as a physical drive in Disk Utility.</li><li>Connect the enclosure directly with an appropriate Thunderbolt or USB4 cable, if supported.</li><li>Choose Refresh in NVMe Monitor. If your manually selected drive has reconnected, select it again in Settings → Monitoring.</li></ol>
-      <h2>Notifications and temperature units</h2><p>Enable notifications in Settings → Alerts and allow them in macOS. In Settings → Monitoring, choose Celsius, Fahrenheit, or the system setting.</p>
-      <h2>Optional diagnostics</h2><p>In Settings → Support &amp; Privacy, you can preview or clear local MetricKit reports. Choose Attach MetricKit Diagnostics if you wish to share a report. Enter the support address in your email draft and review the message and attachment before sending.</p>
-      <p><a href="/privacy/">Read the Privacy Policy</a></p>
+      <header class="page-header">
+        <h1>NVMe Monitor Support</h1>
+        <p class="lede">Tell us what you were trying to do and what happened. Include your Mac model, macOS version, SSD model and enclosure model if they are relevant.</p>
+        <p><a class="button" href="mailto:support@nvmemonitor.app">Email support · <bdi>support@nvmemonitor.app</bdi></a></p>
+      </header>
+      <section class="topic"><h2 id="compatibility">Which drives work?</h2><p>NVMe Monitor needs macOS 27 or later and an external SSD that macOS can see as native NVMe. Compatible Thunderbolt and USB4 enclosures can expose the controller over PCIe. Some enclosures hide SMART data even when Finder can access your files.</p></section>
+      <section class="topic"><h2 id="missing-drive">My drive or its SMART data is missing</h2>
+        <ol class="steps"><li>Confirm the SSD appears as a physical drive in Disk Utility.</li><li>Connect the enclosure directly with an appropriate Thunderbolt or USB4 cable, if supported.</li><li>Choose Refresh in NVMe Monitor. If your manually selected drive has reconnected, select it again in Settings → Monitoring.</li></ol></section>
+      <section class="topic"><h2>Notifications, Focus and temperature units</h2><p>Enable notifications in Settings → Alerts and allow them in macOS. In Settings → Monitoring, choose Celsius, Fahrenheit, or the system setting.</p><p>Critical health alerts can be delivered as Time Sensitive. To mute temperature warnings during a Focus, add the NVMe Monitor filter to that Focus in System Settings.</p></section>
+      <section class="topic"><h2>A widget or control shows an old reading</h2><p>Widgets and Control Center controls show the last reading the app took. Keep NVMe Monitor running in the menu bar, then choose Refresh to update them.</p></section>
+      <section class="topic"><h2>The summary looks basic</h2><p>The summary is written with Apple Intelligence when it is available on your Mac and in your language, and turned on. Otherwise NVMe Monitor shows a basic summary. Everything else works the same.</p></section>
+      <section class="topic"><h2>Error log and self-tests</h2><p>NVMe Monitor only reads what the drive has recorded. It cannot start a self-test, clear the log or change the drive.</p></section>
+      <section class="topic"><h2>Optional diagnostics</h2><p>In Settings → Support &amp; Privacy, you can preview or clear local MetricKit reports. Choose Attach MetricKit Diagnostics if you wish to share a report. Enter the support address in your email draft and review the message and attachment before sending.</p></section>
+      <p><a class="text-link" href="/privacy/">Read the Privacy Policy</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/">NVMe Monitor</a><p>Runs locally on your Mac. No account required.</p></div>
-    <div><p>Get Drive Temperature in Shortcuts</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="Footer"><a href="/">Overview</a><a href="/support/" aria-current="page">Support</a><a href="/privacy/">Privacy</a><a href="/press/">Press Kit</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/">NVMe Monitor</a><p>Runs locally on your Mac. No account required.</p></div>
+        <nav aria-label="Footer"><a href="/">Overview</a><a href="/support/" aria-current="page">Support</a><a href="/privacy/">Privacy</a><a href="/press/">Press Kit</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>Get Drive Temperature in Shortcuts</p></div>
+    </div>
   </footer>
 </body>
 </html>

@@ -26,8 +26,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://nvmemonitor.app/zh-hant/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://nvmemonitor.app/privacy/">
   <link rel="icon" type="image/png" href="/assets/icon.png">
-  <script src="/assets/releases/preferences.ed91cb380066cac9.js"></script>
-  <link rel="stylesheet" href="/assets/releases/site.fd20e840d6c0fe31.css">
+  <script src="/assets/releases/preferences.69476878d4e2b32e.js"></script>
+  <link rel="stylesheet" href="/assets/releases/site.5e0ac19c2dcebb5d.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NVMe Monitor">
   <meta property="og:url" content="https://nvmemonitor.app/hi/privacy/">
@@ -36,17 +36,18 @@
   <meta property="og:image" content="https://nvmemonitor.app/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NVMe Monitor में कनेक्ट की गई बाहरी SSD, उसका समग्र तापमान, सेंसर की रीडिंग और SMART डेटा दिख रहे हैं">
+  <meta property="og:image:alt" content="NVMe Monitor का पॉपओवर: गर्म हो रही ड्राइव, पिछले एक घंटे के चार्ट के साथ उसका तापमान, छोटा सारांश, और तापमान का विवरण, स्थिति का विवरण तथा त्रुटि लॉग और सेल्फ़-टेस्ट की पंक्तियाँ">
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <a class="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
-  <header class="bar masthead">
-    <a class="brand" href="/hi/"><img src="/assets/icon.png" alt="" width="34" height="34"> NVMe Monitor</a>
-    <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>मेनू</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
-    <div class="masthead-content" id="masthead-content">
-      <nav aria-label="मुख्य नेविगेशन"><a href="/hi/" class="desktop-link">परिचय</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/" aria-current="page" class="desktop-link">गोपनीयता</a><a href="/hi/press/" class="desktop-link">प्रेस किट</a></nav>
-      <div class="site-controls"><div class="control control-language">
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="/hi/"><img src="/assets/icon.png" alt="" width="28" height="28"> NVMe Monitor</a>
+      <button type="button" class="mobile-toggle" aria-controls="masthead-content" aria-expanded="false" hidden><span>मेनू</span><span class="glyph glyph-menu" aria-hidden="true"></span><span class="glyph glyph-close" aria-hidden="true"></span></button>
+      <div class="masthead-content" id="masthead-content">
+        <nav aria-label="मुख्य नेविगेशन"><a href="/hi/">परिचय</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/" aria-current="page">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+        <div class="site-controls"><div class="control control-language">
         <span class="control-caption" id="language-label">भाषा</span>
         <details class="dropdown" id="language">
           <summary class="dropdown-trigger" aria-labelledby="language-label language-value">
@@ -63,10 +64,11 @@
           <ul class="dropdown-options"><li><button type="button" dir="auto" data-value="system" aria-pressed="true">सिस्टम के अनुसार</button></li><li><button type="button" dir="auto" data-value="light" aria-pressed="false">हल्की</button></li><li><button type="button" dir="auto" data-value="dark" aria-pressed="false">गहरी</button></li></ul>
         </details>
       </div></div>
+      </div>
     </div>
   </header>
   <main id="main">
-    <article>
+    <article class="policy">
       <h1>गोपनीयता नीति</h1>
       <p>प्रकाशक: Ramiz Kichibekov</p><p>संक्षेप में: NVMe Monitor के पास नेटवर्क की पहुँच नहीं है। वह ऐनालिटिक्स, विज्ञापन या खातों का इस्तेमाल नहीं करता। वह डिस्क पर रीडिंग का कोई इतिहास नहीं रखता। सीरियल नंबर कभी सेव नहीं किए जाते और न ही दिखाए जाते हैं।</p>
       <h2>ड्राइव की जानकारी</h2><p>ऐप ड्राइव के मॉडल, कनेक्शन के प्रकार, क्षमता और macOS में डिस्क के मौजूदा पहचानकर्ता जैसी जानकारी पढ़ता है। वह SMART से तापमान, चेतावनियाँ, इस्तेमाल के काउंटर, त्रुटि लॉग और सेल्फ़-टेस्ट के नतीजे भी पढ़ता है। ऐप ड्राइव की फ़ाइलें नहीं खोलता। जब ऐप ड्राइव की तापमान सीमाएँ पढ़ता है, तो macOS उनके साथ ड्राइव का सीरियल नंबर भी लौटाता है। ऐप सीरियल नंबर को तुरंत मिटा देता है और उसे कभी सेव नहीं करता, न ही दिखाता है। चार्ट के लिए पिछले एक घंटे के तापमान सिर्फ़ मेमोरी में रहते हैं और ऐप बंद करने पर मिट जाते हैं।</p>
@@ -84,11 +86,15 @@
       <p>गोपनीयता के सवालों के लिए या ईमेल से भेजी गई अपनी जानकारी हटवाने के लिए हमसे संपर्क करें। <a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></p>
     </article>
   </main>
-  <footer class="bar footer">
-    <div><a class="footer-name" href="/hi/">NVMe Monitor</a><p>आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p></div>
-    <div><p>शॉर्टकट्स में “ड्राइव का तापमान पाएँ” क्रिया</p><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a></div>
-    <nav aria-label="पेज का निचला हिस्सा"><a href="/hi/">परिचय</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/" aria-current="page">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
-    <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+  <footer class="footer">
+    <div class="bar">
+      <div class="footer-row">
+        <div class="footer-identity"><a class="footer-name" href="/hi/">NVMe Monitor</a><p>आपके Mac पर ही चलता है। किसी खाते की ज़रूरत नहीं।</p></div>
+        <nav aria-label="पेज का निचला हिस्सा"><a href="/hi/">परिचय</a><a href="/hi/support/">सहायता</a><a href="/hi/privacy/" aria-current="page">गोपनीयता</a><a href="/hi/press/">प्रेस किट</a></nav>
+        <a class="store-link" href="https://apps.apple.com/app/id6837879526">Mac App Store</a>
+      </div>
+      <div class="footer-meta"><a href="mailto:support@nvmemonitor.app">support@nvmemonitor.app</a><p>शॉर्टकट्स में “ड्राइव का तापमान पाएँ” क्रिया</p></div>
+    </div>
   </footer>
 </body>
 </html>
