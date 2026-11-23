@@ -1,0 +1,1124 @@
+{
+  "ar": {
+    "hero-light-c": [
+      840,
+      1330
+    ],
+    "hero-light-f": [
+      840,
+      1330
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1324
+    ],
+    "health-light": [
+      768,
+      1342
+    ],
+    "alerts-light": [
+      1315,
+      666
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1330
+    ],
+    "hero-dark-f": [
+      840,
+      1330
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1324
+    ],
+    "health-dark": [
+      768,
+      1342
+    ],
+    "alerts-dark": [
+      1315,
+      666
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "de": {
+    "hero-light-c": [
+      840,
+      1446
+    ],
+    "hero-light-f": [
+      840,
+      1446
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1496
+    ],
+    "health-light": [
+      768,
+      1514
+    ],
+    "alerts-light": [
+      1251,
+      701
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1446
+    ],
+    "hero-dark-f": [
+      840,
+      1446
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1496
+    ],
+    "health-dark": [
+      768,
+      1514
+    ],
+    "alerts-dark": [
+      1251,
+      701
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "en": {
+    "hero-light-c": [
+      840,
+      1330
+    ],
+    "hero-light-f": [
+      840,
+      1330
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1324
+    ],
+    "health-light": [
+      768,
+      1342
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1330
+    ],
+    "hero-dark-f": [
+      840,
+      1330
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1324
+    ],
+    "health-dark": [
+      768,
+      1342
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "es": {
+    "hero-light-c": [
+      840,
+      1402
+    ],
+    "hero-light-f": [
+      840,
+      1402
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1352
+    ],
+    "health-light": [
+      768,
+      1514
+    ],
+    "alerts-light": [
+      1315,
+      701
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1402
+    ],
+    "hero-dark-f": [
+      840,
+      1402
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1352
+    ],
+    "health-dark": [
+      768,
+      1514
+    ],
+    "alerts-dark": [
+      1315,
+      701
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "fr": {
+    "hero-light-c": [
+      840,
+      1402
+    ],
+    "hero-light-f": [
+      840,
+      1402
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1412
+    ],
+    "health-light": [
+      768,
+      1442
+    ],
+    "alerts-light": [
+      1221,
+      759
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1402
+    ],
+    "hero-dark-f": [
+      840,
+      1402
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1412
+    ],
+    "health-dark": [
+      768,
+      1442
+    ],
+    "alerts-dark": [
+      1221,
+      759
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "hi": {
+    "hero-light-c": [
+      840,
+      1330
+    ],
+    "hero-light-f": [
+      840,
+      1330
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1356
+    ],
+    "health-light": [
+      768,
+      1342
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1330
+    ],
+    "hero-dark-f": [
+      840,
+      1330
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1356
+    ],
+    "health-dark": [
+      768,
+      1342
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "id": {
+    "hero-light-c": [
+      840,
+      1410
+    ],
+    "hero-light-f": [
+      840,
+      1410
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1384
+    ],
+    "health-light": [
+      768,
+      1370
+    ],
+    "alerts-light": [
+      1315,
+      701
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1410
+    ],
+    "hero-dark-f": [
+      840,
+      1410
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1384
+    ],
+    "health-dark": [
+      768,
+      1370
+    ],
+    "alerts-dark": [
+      1315,
+      701
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "it": {
+    "hero-light-c": [
+      840,
+      1402
+    ],
+    "hero-light-f": [
+      840,
+      1402
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1324
+    ],
+    "health-light": [
+      768,
+      1406
+    ],
+    "alerts-light": [
+      1285,
+      701
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1402
+    ],
+    "hero-dark-f": [
+      840,
+      1402
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1324
+    ],
+    "health-dark": [
+      768,
+      1406
+    ],
+    "alerts-dark": [
+      1285,
+      701
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "ja": {
+    "hero-light-c": [
+      840,
+      1366
+    ],
+    "hero-light-f": [
+      840,
+      1366
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1324
+    ],
+    "health-light": [
+      768,
+      1378
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1366
+    ],
+    "hero-dark-f": [
+      840,
+      1366
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1324
+    ],
+    "health-dark": [
+      768,
+      1378
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "ko": {
+    "hero-light-c": [
+      840,
+      1366
+    ],
+    "hero-light-f": [
+      840,
+      1366
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1324
+    ],
+    "health-light": [
+      768,
+      1342
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1366
+    ],
+    "hero-dark-f": [
+      840,
+      1366
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1324
+    ],
+    "health-dark": [
+      768,
+      1342
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "pt-BR": {
+    "hero-light-c": [
+      840,
+      1402
+    ],
+    "hero-light-f": [
+      840,
+      1402
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1356
+    ],
+    "health-light": [
+      768,
+      1442
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1402
+    ],
+    "hero-dark-f": [
+      840,
+      1402
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1356
+    ],
+    "health-dark": [
+      768,
+      1442
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "ru": {
+    "hero-light-c": [
+      840,
+      1430
+    ],
+    "hero-light-f": [
+      840,
+      1430
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1476
+    ],
+    "health-light": [
+      768,
+      1514
+    ],
+    "alerts-light": [
+      1133,
+      849
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1430
+    ],
+    "hero-dark-f": [
+      840,
+      1430
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1476
+    ],
+    "health-dark": [
+      768,
+      1514
+    ],
+    "alerts-dark": [
+      1133,
+      849
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "tr": {
+    "hero-light-c": [
+      840,
+      1330
+    ],
+    "hero-light-f": [
+      840,
+      1330
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1352
+    ],
+    "health-light": [
+      768,
+      1370
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1330
+    ],
+    "hero-dark-f": [
+      840,
+      1330
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1352
+    ],
+    "health-dark": [
+      768,
+      1370
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "uk": {
+    "hero-light-c": [
+      840,
+      1430
+    ],
+    "hero-light-f": [
+      840,
+      1430
+    ],
+    "summary-light": [
+      768,
+      232
+    ],
+    "temperature-light": [
+      768,
+      1416
+    ],
+    "health-light": [
+      768,
+      1450
+    ],
+    "alerts-light": [
+      1271,
+      759
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1430
+    ],
+    "hero-dark-f": [
+      840,
+      1430
+    ],
+    "summary-dark": [
+      768,
+      232
+    ],
+    "temperature-dark": [
+      768,
+      1416
+    ],
+    "health-dark": [
+      768,
+      1450
+    ],
+    "alerts-dark": [
+      1271,
+      759
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "vi": {
+    "hero-light-c": [
+      840,
+      1366
+    ],
+    "hero-light-f": [
+      840,
+      1366
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1384
+    ],
+    "health-light": [
+      768,
+      1342
+    ],
+    "alerts-light": [
+      1295,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1366
+    ],
+    "hero-dark-f": [
+      840,
+      1366
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1384
+    ],
+    "health-dark": [
+      768,
+      1342
+    ],
+    "alerts-dark": [
+      1295,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "zh-Hans": {
+    "hero-light-c": [
+      840,
+      1330
+    ],
+    "hero-light-f": [
+      840,
+      1330
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1268
+    ],
+    "health-light": [
+      768,
+      1314
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1330
+    ],
+    "hero-dark-f": [
+      840,
+      1330
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1268
+    ],
+    "health-dark": [
+      768,
+      1314
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  },
+  "zh-Hant": {
+    "hero-light-c": [
+      840,
+      1330
+    ],
+    "hero-light-f": [
+      840,
+      1330
+    ],
+    "summary-light": [
+      768,
+      196
+    ],
+    "temperature-light": [
+      768,
+      1268
+    ],
+    "health-light": [
+      768,
+      1314
+    ],
+    "alerts-light": [
+      1315,
+      671
+    ],
+    "widget-small-light": [
+      340,
+      340
+    ],
+    "widget-medium-light": [
+      728,
+      340
+    ],
+    "hero-dark-c": [
+      840,
+      1330
+    ],
+    "hero-dark-f": [
+      840,
+      1330
+    ],
+    "summary-dark": [
+      768,
+      196
+    ],
+    "temperature-dark": [
+      768,
+      1268
+    ],
+    "health-dark": [
+      768,
+      1314
+    ],
+    "alerts-dark": [
+      1315,
+      671
+    ],
+    "widget-small-dark": [
+      340,
+      340
+    ],
+    "widget-medium-dark": [
+      728,
+      340
+    ]
+  }
+}
