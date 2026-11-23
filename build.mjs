@@ -282,7 +282,8 @@ function support(locale, { support: t }) {
 }
 
 function privacy(_locale, { privacy: t }) {
-  const sections = ['readings', 'diagnostics', 'email', 'notifications', 'choices', 'website'];
+  const sections = ['readings', 'stored', 'summary', 'shortcuts', 'eject', 'diagnostics', 'email',
+    'notifications', 'choices', 'network', 'website'];
   return `    <article>
       <h1>${t.heading}</h1>
       <p>${t.publisher}</p><p>${t.intro}</p>
