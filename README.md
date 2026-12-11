@@ -10,14 +10,10 @@ Run `python3 -m http.server --directory public 8000` and open http://localhost:8
 
 Appearance and temperature-unit choices are stored in the visitor’s browser. The Celsius and Fahrenheit previews show the same measurement rendered by the native app with neutral drive identification.
 
-To review the Workbench layout with the original Apple badges while keeping the
-pre-release output in `public/` intact, build to a separate local directory.
-Point `NVME_APPLE_BADGES_DIR` at the original badge files described below.
+To build a separate local preview, set an output directory outside this checkout.
 
 ```sh
-NVME_PREVIEW_DIR="$PWD/../workbench-preview" \
-  NVME_APPLE_BADGES_DIR="/path/to/original/apple/badges" \
-  node build.mjs --published-store
+NVME_PREVIEW_DIR="$PWD/../workbench-preview" node build.mjs
 python3 -m http.server --bind 127.0.0.1 --directory ../workbench-preview 8741
 ```
 
@@ -31,4 +27,4 @@ The Search Console domain property should use DNS ownership verification. Submit
 
 ## Mac App Store release
 
-The default build uses a text link to the product page before release. After the app is available to download, point `NVME_APPLE_BADGES_DIR` at the unmodified Apple Marketing Kit SVGs named `badge-mac-black-<locale>.svg` and run `node build.mjs --published-store`. The build preserves the native badge aspect ratios and uses the English artwork for any locale without a Mac badge. Publish that build once the App Store product page is live.
+The build uses the official black Mac App Store download badges in `public/assets/badges/`. Each page links to NVMe Monitor’s product page. Arabic and Hindi use the English artwork with translated alternative text. To refresh the artwork from another directory, set `NVME_APPLE_BADGES_DIR` to a directory of original Apple SVGs named `badge-mac-black-<locale>.svg` and run `node build.mjs`.

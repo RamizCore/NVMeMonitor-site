@@ -2,7 +2,7 @@ NVMe Monitor for macOS
 
 Developer: Ramiz Kichibekov
 Platform: macOS 27 or later
-Version: 1.0, in preparation for the Mac App Store
+Version: 1.0, available on the Mac App Store
 App interface: 17 languages
 Website: https://nvmemonitor.app/
 Contact: support@nvmemonitor.app
